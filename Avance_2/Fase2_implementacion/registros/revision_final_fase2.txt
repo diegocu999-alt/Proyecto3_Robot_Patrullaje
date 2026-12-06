@@ -1,0 +1,65 @@
+====================================
+REVISION FINAL - FASE 2
+====================================
+vie 20 nov 2026 22:23:18 -05
+
+=== CODIGO PYTHON ===
+-rw-rw-r-- 1 diego diego 2,2K nov 20 18:08 codigo/comparar_matlab_python.py
+-rw-rw-r-- 1 diego diego 1,7K nov 20 22:08 codigo/controlador_ensayo_espejo.py
+-rw-rw-r-- 1 diego diego 1,6K nov 20 21:59 codigo/controlador_ensayo_original.py
+-rw-rw-r-- 1 diego diego 1,6K nov 20 22:01 codigo/controlador_ensayo.py
+-rw-rw-r-- 1 diego diego 5,9K nov 20 20:01 codigo/controlador_integrado_antes_modo_espejo.py
+-rw-rw-r-- 1 diego diego 4,9K nov 20 19:46 codigo/controlador_integrado_antes_seguridad_lidar.py
+-rw-rw-r-- 1 diego diego 4,9K nov 20 19:44 codigo/controlador_integrado_paso65.py
+-rw-rw-r-- 1 diego diego 6,8K nov 20 20:22 codigo/controlador_integrado_paso71_validado.py
+-rw-rw-r-- 1 diego diego 6,8K nov 20 20:16 codigo/controlador_integrado.py
+-rw-rw-r-- 1 diego diego 4,9K nov 20 19:36 codigo/controlador_integrado_seguro.py
+-rwxrwxr-x 1 diego diego 3,0K nov 20 16:10 codigo/controlador_pared_antes_filtro.py
+-rwxrwxr-x 1 diego diego 4,5K nov 20 19:15 codigo/controlador_pared_antes_integracion.py
+-rwxrwxr-x 1 diego diego 2,8K nov 20 14:50 codigo/controlador_pared_diagnostico.py
+-rwxrwxr-x 1 diego diego 4,3K nov 20 18:14 codigo/controlador_pared_filtro_validado.py
+-rwxrwxr-x 1 diego diego  947 nov 20 14:20 codigo/controlador_pared_paso29.py
+-rwxrwxr-x 1 diego diego 4,5K nov 20 18:39 codigo/controlador_pared.py
+-rw-rw-r-- 1 diego diego 1,1K nov 20 19:12 codigo/modo_espejo.py
+-rw-rw-r-- 1 diego diego 6,0K nov 20 17:16 codigo/motor_difuso.py
+-rw-rw-r-- 1 diego diego 2,0K nov 20 20:18 codigo/prueba_cambio_lado.py
+-rw-rw-r-- 1 diego diego 1,2K nov 20 19:59 codigo/prueba_lidar_seguro.py
+-rw-rw-r-- 1 diego diego 1,7K nov 20 20:24 codigo/prueba_parada_automatica.py
+-rw-rw-r-- 1 diego diego 2,3K nov 20 19:41 codigo/prueba_seguridad_integrada.py
+-rw-rw-r-- 1 diego diego 1,5K nov 20 19:08 codigo/supervisor_seguridad.py
+
+=== CONTROLADOR MATLAB ===
+total 12K
+-rw-rw-r-- 1 diego diego 1,2K nov 20 17:13 controlador_pared.fis
+-rw-rw-r-- 1 diego diego 1,2K nov 20 17:14 controlador_pared_original.fis
+-rwxrwxr-x 1 diego diego  326 nov 20 17:53 resultados_matlab.csv
+
+=== MUNDO GAZEBO ===
+total 4,0K
+-rw-rw-r-- 1 diego diego 1,3K nov 20 10:45 pasillo.world
+
+=== PRUEBAS REALIZADAS ===
+total 32K
+-rw-rw-r-- 1 diego diego  888 nov 20 18:09 comparacion_matlab_python.csv
+-rw-rw-r-- 1 diego diego 3,3K nov 20 14:09 lectura_lidar.txt
+-rw-rw-r-- 1 diego diego  227 nov 20 20:25 parada_automatica.txt
+-rw-rw-r-- 1 diego diego  359 nov 20 20:19 prueba_cambio_lado.txt
+-rw-rw-r-- 1 diego diego  279 nov 20 19:13 pruebas_modo_espejo.txt
+-rw-rw-r-- 1 diego diego  484 nov 20 17:21 pruebas_motor_difuso.txt
+-rw-rw-r-- 1 diego diego  282 nov 20 19:11 pruebas_seguridad.txt
+-rw-rw-r-- 1 diego diego  271 nov 20 19:43 seguridad_integrada.txt
+
+=== EVIDENCIAS GRAFICAS ===
+total 0
+
+=== REGISTROS ===
+total 36K
+-rw-rw-r-- 1 diego diego   85 nov 10 20:35 herramientas_instaladas.txt
+-rw-rw-r-- 1 diego diego  284 nov 20 10:01 instalacion_gazebo.txt
+-rw-rw-r-- 1 diego diego  262 nov 20 13:13 paquetes_turtlebot3.txt
+-rw-rw-r-- 1 diego diego  108 nov 20 10:48 pruebas_gazebo.txt
+-rw-rw-r-- 1 diego diego 1,5K nov 20 22:17 pruebas_ros2.txt
+-rw-r--r-- 1 diego diego  116 nov 10 20:38 repositorio_ros2.txt
+-rw-rw-r-- 1 diego diego  383 nov 20 09:27 revision_antes_gazebo.txt
+-rw-rw-r-- 1 diego diego 2,9K nov 20 22:23 revision_final_fase2.txt
+-rw-rw-r-- 1 diego diego 1,5K nov 10 21:11 verificacion_ros2.txt

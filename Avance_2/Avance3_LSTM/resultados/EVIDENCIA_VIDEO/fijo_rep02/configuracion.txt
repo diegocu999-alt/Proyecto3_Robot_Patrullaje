@@ -1,0 +1,6 @@
+Modo: fijo
+Repeticion: 2
+SoC inicial configurado: 45%
+Carga: 0.25 kg
+Velocidad: 0.10 m/s
+Calentamiento LSTM comun a ambos modos

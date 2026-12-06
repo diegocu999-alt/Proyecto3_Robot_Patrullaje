@@ -1,0 +1,1047 @@
+publisher: beginning loop
+publishing #1: std_msgs.msg.Float32(data=0.25)
+
+publishing #2: std_msgs.msg.Float32(data=0.25)
+
+publishing #3: std_msgs.msg.Float32(data=0.25)
+
+publishing #4: std_msgs.msg.Float32(data=0.25)
+
+publishing #5: std_msgs.msg.Float32(data=0.25)
+
+publishing #6: std_msgs.msg.Float32(data=0.25)
+
+publishing #7: std_msgs.msg.Float32(data=0.25)
+
+publishing #8: std_msgs.msg.Float32(data=0.25)
+
+publishing #9: std_msgs.msg.Float32(data=0.25)
+
+publishing #10: std_msgs.msg.Float32(data=0.25)
+
+publishing #11: std_msgs.msg.Float32(data=0.25)
+
+publishing #12: std_msgs.msg.Float32(data=0.25)
+
+publishing #13: std_msgs.msg.Float32(data=0.25)
+
+publishing #14: std_msgs.msg.Float32(data=0.25)
+
+publishing #15: std_msgs.msg.Float32(data=0.25)
+
+publishing #16: std_msgs.msg.Float32(data=0.25)
+
+publishing #17: std_msgs.msg.Float32(data=0.25)
+
+publishing #18: std_msgs.msg.Float32(data=0.25)
+
+publishing #19: std_msgs.msg.Float32(data=0.25)
+
+publishing #20: std_msgs.msg.Float32(data=0.25)
+
+publishing #21: std_msgs.msg.Float32(data=0.25)
+
+publishing #22: std_msgs.msg.Float32(data=0.25)
+
+publishing #23: std_msgs.msg.Float32(data=0.25)
+
+publishing #24: std_msgs.msg.Float32(data=0.25)
+
+publishing #25: std_msgs.msg.Float32(data=0.25)
+
+publishing #26: std_msgs.msg.Float32(data=0.25)
+
+publishing #27: std_msgs.msg.Float32(data=0.25)
+
+publishing #28: std_msgs.msg.Float32(data=0.25)
+
+publishing #29: std_msgs.msg.Float32(data=0.25)
+
+publishing #30: std_msgs.msg.Float32(data=0.25)
+
+publishing #31: std_msgs.msg.Float32(data=0.25)
+
+publishing #32: std_msgs.msg.Float32(data=0.25)
+
+publishing #33: std_msgs.msg.Float32(data=0.25)
+
+publishing #34: std_msgs.msg.Float32(data=0.25)
+
+publishing #35: std_msgs.msg.Float32(data=0.25)
+
+publishing #36: std_msgs.msg.Float32(data=0.25)
+
+publishing #37: std_msgs.msg.Float32(data=0.25)
+
+publishing #38: std_msgs.msg.Float32(data=0.25)
+
+publishing #39: std_msgs.msg.Float32(data=0.25)
+
+publishing #40: std_msgs.msg.Float32(data=0.25)
+
+publishing #41: std_msgs.msg.Float32(data=0.25)
+
+publishing #42: std_msgs.msg.Float32(data=0.25)
+
+publishing #43: std_msgs.msg.Float32(data=0.25)
+
+publishing #44: std_msgs.msg.Float32(data=0.25)
+
+publishing #45: std_msgs.msg.Float32(data=0.25)
+
+publishing #46: std_msgs.msg.Float32(data=0.25)
+
+publishing #47: std_msgs.msg.Float32(data=0.25)
+
+publishing #48: std_msgs.msg.Float32(data=0.25)
+
+publishing #49: std_msgs.msg.Float32(data=0.25)
+
+publishing #50: std_msgs.msg.Float32(data=0.25)
+
+publishing #51: std_msgs.msg.Float32(data=0.25)
+
+publishing #52: std_msgs.msg.Float32(data=0.25)
+
+publishing #53: std_msgs.msg.Float32(data=0.25)
+
+publishing #54: std_msgs.msg.Float32(data=0.25)
+
+publishing #55: std_msgs.msg.Float32(data=0.25)
+
+publishing #56: std_msgs.msg.Float32(data=0.25)
+
+publishing #57: std_msgs.msg.Float32(data=0.25)
+
+publishing #58: std_msgs.msg.Float32(data=0.25)
+
+publishing #59: std_msgs.msg.Float32(data=0.25)
+
+publishing #60: std_msgs.msg.Float32(data=0.25)
+
+publishing #61: std_msgs.msg.Float32(data=0.25)
+
+publishing #62: std_msgs.msg.Float32(data=0.25)
+
+publishing #63: std_msgs.msg.Float32(data=0.25)
+
+publishing #64: std_msgs.msg.Float32(data=0.25)
+
+publishing #65: std_msgs.msg.Float32(data=0.25)
+
+publishing #66: std_msgs.msg.Float32(data=0.25)
+
+publishing #67: std_msgs.msg.Float32(data=0.25)
+
+publishing #68: std_msgs.msg.Float32(data=0.25)
+
+publishing #69: std_msgs.msg.Float32(data=0.25)
+
+publishing #70: std_msgs.msg.Float32(data=0.25)
+
+publishing #71: std_msgs.msg.Float32(data=0.25)
+
+publishing #72: std_msgs.msg.Float32(data=0.25)
+
+publishing #73: std_msgs.msg.Float32(data=0.25)
+
+publishing #74: std_msgs.msg.Float32(data=0.25)
+
+publishing #75: std_msgs.msg.Float32(data=0.25)
+
+publishing #76: std_msgs.msg.Float32(data=0.25)
+
+publishing #77: std_msgs.msg.Float32(data=0.25)
+
+publishing #78: std_msgs.msg.Float32(data=0.25)
+
+publishing #79: std_msgs.msg.Float32(data=0.25)
+
+publishing #80: std_msgs.msg.Float32(data=0.25)
+
+publishing #81: std_msgs.msg.Float32(data=0.25)
+
+publishing #82: std_msgs.msg.Float32(data=0.25)
+
+publishing #83: std_msgs.msg.Float32(data=0.25)
+
+publishing #84: std_msgs.msg.Float32(data=0.25)
+
+publishing #85: std_msgs.msg.Float32(data=0.25)
+
+publishing #86: std_msgs.msg.Float32(data=0.25)
+
+publishing #87: std_msgs.msg.Float32(data=0.25)
+
+publishing #88: std_msgs.msg.Float32(data=0.25)
+
+publishing #89: std_msgs.msg.Float32(data=0.25)
+
+publishing #90: std_msgs.msg.Float32(data=0.25)
+
+publishing #91: std_msgs.msg.Float32(data=0.25)
+
+publishing #92: std_msgs.msg.Float32(data=0.25)
+
+publishing #93: std_msgs.msg.Float32(data=0.25)
+
+publishing #94: std_msgs.msg.Float32(data=0.25)
+
+publishing #95: std_msgs.msg.Float32(data=0.25)
+
+publishing #96: std_msgs.msg.Float32(data=0.25)
+
+publishing #97: std_msgs.msg.Float32(data=0.25)
+
+publishing #98: std_msgs.msg.Float32(data=0.25)
+
+publishing #99: std_msgs.msg.Float32(data=0.25)
+
+publishing #100: std_msgs.msg.Float32(data=0.25)
+
+publishing #101: std_msgs.msg.Float32(data=0.25)
+
+publishing #102: std_msgs.msg.Float32(data=0.25)
+
+publishing #103: std_msgs.msg.Float32(data=0.25)
+
+publishing #104: std_msgs.msg.Float32(data=0.25)
+
+publishing #105: std_msgs.msg.Float32(data=0.25)
+
+publishing #106: std_msgs.msg.Float32(data=0.25)
+
+publishing #107: std_msgs.msg.Float32(data=0.25)
+
+publishing #108: std_msgs.msg.Float32(data=0.25)
+
+publishing #109: std_msgs.msg.Float32(data=0.25)
+
+publishing #110: std_msgs.msg.Float32(data=0.25)
+
+publishing #111: std_msgs.msg.Float32(data=0.25)
+
+publishing #112: std_msgs.msg.Float32(data=0.25)
+
+publishing #113: std_msgs.msg.Float32(data=0.25)
+
+publishing #114: std_msgs.msg.Float32(data=0.25)
+
+publishing #115: std_msgs.msg.Float32(data=0.25)
+
+publishing #116: std_msgs.msg.Float32(data=0.25)
+
+publishing #117: std_msgs.msg.Float32(data=0.25)
+
+publishing #118: std_msgs.msg.Float32(data=0.25)
+
+publishing #119: std_msgs.msg.Float32(data=0.25)
+
+publishing #120: std_msgs.msg.Float32(data=0.25)
+
+publishing #121: std_msgs.msg.Float32(data=0.25)
+
+publishing #122: std_msgs.msg.Float32(data=0.25)
+
+publishing #123: std_msgs.msg.Float32(data=0.25)
+
+publishing #124: std_msgs.msg.Float32(data=0.25)
+
+publishing #125: std_msgs.msg.Float32(data=0.25)
+
+publishing #126: std_msgs.msg.Float32(data=0.25)
+
+publishing #127: std_msgs.msg.Float32(data=0.25)
+
+publishing #128: std_msgs.msg.Float32(data=0.25)
+
+publishing #129: std_msgs.msg.Float32(data=0.25)
+
+publishing #130: std_msgs.msg.Float32(data=0.25)
+
+publishing #131: std_msgs.msg.Float32(data=0.25)
+
+publishing #132: std_msgs.msg.Float32(data=0.25)
+
+publishing #133: std_msgs.msg.Float32(data=0.25)
+
+publishing #134: std_msgs.msg.Float32(data=0.25)
+
+publishing #135: std_msgs.msg.Float32(data=0.25)
+
+publishing #136: std_msgs.msg.Float32(data=0.25)
+
+publishing #137: std_msgs.msg.Float32(data=0.25)
+
+publishing #138: std_msgs.msg.Float32(data=0.25)
+
+publishing #139: std_msgs.msg.Float32(data=0.25)
+
+publishing #140: std_msgs.msg.Float32(data=0.25)
+
+publishing #141: std_msgs.msg.Float32(data=0.25)
+
+publishing #142: std_msgs.msg.Float32(data=0.25)
+
+publishing #143: std_msgs.msg.Float32(data=0.25)
+
+publishing #144: std_msgs.msg.Float32(data=0.25)
+
+publishing #145: std_msgs.msg.Float32(data=0.25)
+
+publishing #146: std_msgs.msg.Float32(data=0.25)
+
+publishing #147: std_msgs.msg.Float32(data=0.25)
+
+publishing #148: std_msgs.msg.Float32(data=0.25)
+
+publishing #149: std_msgs.msg.Float32(data=0.25)
+
+publishing #150: std_msgs.msg.Float32(data=0.25)
+
+publishing #151: std_msgs.msg.Float32(data=0.25)
+
+publishing #152: std_msgs.msg.Float32(data=0.25)
+
+publishing #153: std_msgs.msg.Float32(data=0.25)
+
+publishing #154: std_msgs.msg.Float32(data=0.25)
+
+publishing #155: std_msgs.msg.Float32(data=0.25)
+
+publishing #156: std_msgs.msg.Float32(data=0.25)
+
+publishing #157: std_msgs.msg.Float32(data=0.25)
+
+publishing #158: std_msgs.msg.Float32(data=0.25)
+
+publishing #159: std_msgs.msg.Float32(data=0.25)
+
+publishing #160: std_msgs.msg.Float32(data=0.25)
+
+publishing #161: std_msgs.msg.Float32(data=0.25)
+
+publishing #162: std_msgs.msg.Float32(data=0.25)
+
+publishing #163: std_msgs.msg.Float32(data=0.25)
+
+publishing #164: std_msgs.msg.Float32(data=0.25)
+
+publishing #165: std_msgs.msg.Float32(data=0.25)
+
+publishing #166: std_msgs.msg.Float32(data=0.25)
+
+publishing #167: std_msgs.msg.Float32(data=0.25)
+
+publishing #168: std_msgs.msg.Float32(data=0.25)
+
+publishing #169: std_msgs.msg.Float32(data=0.25)
+
+publishing #170: std_msgs.msg.Float32(data=0.25)
+
+publishing #171: std_msgs.msg.Float32(data=0.25)
+
+publishing #172: std_msgs.msg.Float32(data=0.25)
+
+publishing #173: std_msgs.msg.Float32(data=0.25)
+
+publishing #174: std_msgs.msg.Float32(data=0.25)
+
+publishing #175: std_msgs.msg.Float32(data=0.25)
+
+publishing #176: std_msgs.msg.Float32(data=0.25)
+
+publishing #177: std_msgs.msg.Float32(data=0.25)
+
+publishing #178: std_msgs.msg.Float32(data=0.25)
+
+publishing #179: std_msgs.msg.Float32(data=0.25)
+
+publishing #180: std_msgs.msg.Float32(data=0.25)
+
+publishing #181: std_msgs.msg.Float32(data=0.25)
+
+publishing #182: std_msgs.msg.Float32(data=0.25)
+
+publishing #183: std_msgs.msg.Float32(data=0.25)
+
+publishing #184: std_msgs.msg.Float32(data=0.25)
+
+publishing #185: std_msgs.msg.Float32(data=0.25)
+
+publishing #186: std_msgs.msg.Float32(data=0.25)
+
+publishing #187: std_msgs.msg.Float32(data=0.25)
+
+publishing #188: std_msgs.msg.Float32(data=0.25)
+
+publishing #189: std_msgs.msg.Float32(data=0.25)
+
+publishing #190: std_msgs.msg.Float32(data=0.25)
+
+publishing #191: std_msgs.msg.Float32(data=0.25)
+
+publishing #192: std_msgs.msg.Float32(data=0.25)
+
+publishing #193: std_msgs.msg.Float32(data=0.25)
+
+publishing #194: std_msgs.msg.Float32(data=0.25)
+
+publishing #195: std_msgs.msg.Float32(data=0.25)
+
+publishing #196: std_msgs.msg.Float32(data=0.25)
+
+publishing #197: std_msgs.msg.Float32(data=0.25)
+
+publishing #198: std_msgs.msg.Float32(data=0.25)
+
+publishing #199: std_msgs.msg.Float32(data=0.25)
+
+publishing #200: std_msgs.msg.Float32(data=0.25)
+
+publishing #201: std_msgs.msg.Float32(data=0.25)
+
+publishing #202: std_msgs.msg.Float32(data=0.25)
+
+publishing #203: std_msgs.msg.Float32(data=0.25)
+
+publishing #204: std_msgs.msg.Float32(data=0.25)
+
+publishing #205: std_msgs.msg.Float32(data=0.25)
+
+publishing #206: std_msgs.msg.Float32(data=0.25)
+
+publishing #207: std_msgs.msg.Float32(data=0.25)
+
+publishing #208: std_msgs.msg.Float32(data=0.25)
+
+publishing #209: std_msgs.msg.Float32(data=0.25)
+
+publishing #210: std_msgs.msg.Float32(data=0.25)
+
+publishing #211: std_msgs.msg.Float32(data=0.25)
+
+publishing #212: std_msgs.msg.Float32(data=0.25)
+
+publishing #213: std_msgs.msg.Float32(data=0.25)
+
+publishing #214: std_msgs.msg.Float32(data=0.25)
+
+publishing #215: std_msgs.msg.Float32(data=0.25)
+
+publishing #216: std_msgs.msg.Float32(data=0.25)
+
+publishing #217: std_msgs.msg.Float32(data=0.25)
+
+publishing #218: std_msgs.msg.Float32(data=0.25)
+
+publishing #219: std_msgs.msg.Float32(data=0.25)
+
+publishing #220: std_msgs.msg.Float32(data=0.25)
+
+publishing #221: std_msgs.msg.Float32(data=0.25)
+
+publishing #222: std_msgs.msg.Float32(data=0.25)
+
+publishing #223: std_msgs.msg.Float32(data=0.25)
+
+publishing #224: std_msgs.msg.Float32(data=0.25)
+
+publishing #225: std_msgs.msg.Float32(data=0.25)
+
+publishing #226: std_msgs.msg.Float32(data=0.25)
+
+publishing #227: std_msgs.msg.Float32(data=0.25)
+
+publishing #228: std_msgs.msg.Float32(data=0.25)
+
+publishing #229: std_msgs.msg.Float32(data=0.25)
+
+publishing #230: std_msgs.msg.Float32(data=0.25)
+
+publishing #231: std_msgs.msg.Float32(data=0.25)
+
+publishing #232: std_msgs.msg.Float32(data=0.25)
+
+publishing #233: std_msgs.msg.Float32(data=0.25)
+
+publishing #234: std_msgs.msg.Float32(data=0.25)
+
+publishing #235: std_msgs.msg.Float32(data=0.25)
+
+publishing #236: std_msgs.msg.Float32(data=0.25)
+
+publishing #237: std_msgs.msg.Float32(data=0.25)
+
+publishing #238: std_msgs.msg.Float32(data=0.25)
+
+publishing #239: std_msgs.msg.Float32(data=0.25)
+
+publishing #240: std_msgs.msg.Float32(data=0.25)
+
+publishing #241: std_msgs.msg.Float32(data=0.25)
+
+publishing #242: std_msgs.msg.Float32(data=0.25)
+
+publishing #243: std_msgs.msg.Float32(data=0.25)
+
+publishing #244: std_msgs.msg.Float32(data=0.25)
+
+publishing #245: std_msgs.msg.Float32(data=0.25)
+
+publishing #246: std_msgs.msg.Float32(data=0.25)
+
+publishing #247: std_msgs.msg.Float32(data=0.25)
+
+publishing #248: std_msgs.msg.Float32(data=0.25)
+
+publishing #249: std_msgs.msg.Float32(data=0.25)
+
+publishing #250: std_msgs.msg.Float32(data=0.25)
+
+publishing #251: std_msgs.msg.Float32(data=0.25)
+
+publishing #252: std_msgs.msg.Float32(data=0.25)
+
+publishing #253: std_msgs.msg.Float32(data=0.25)
+
+publishing #254: std_msgs.msg.Float32(data=0.25)
+
+publishing #255: std_msgs.msg.Float32(data=0.25)
+
+publishing #256: std_msgs.msg.Float32(data=0.25)
+
+publishing #257: std_msgs.msg.Float32(data=0.25)
+
+publishing #258: std_msgs.msg.Float32(data=0.25)
+
+publishing #259: std_msgs.msg.Float32(data=0.25)
+
+publishing #260: std_msgs.msg.Float32(data=0.25)
+
+publishing #261: std_msgs.msg.Float32(data=0.25)
+
+publishing #262: std_msgs.msg.Float32(data=0.25)
+
+publishing #263: std_msgs.msg.Float32(data=0.25)
+
+publishing #264: std_msgs.msg.Float32(data=0.25)
+
+publishing #265: std_msgs.msg.Float32(data=0.25)
+
+publishing #266: std_msgs.msg.Float32(data=0.25)
+
+publishing #267: std_msgs.msg.Float32(data=0.25)
+
+publishing #268: std_msgs.msg.Float32(data=0.25)
+
+publishing #269: std_msgs.msg.Float32(data=0.25)
+
+publishing #270: std_msgs.msg.Float32(data=0.25)
+
+publishing #271: std_msgs.msg.Float32(data=0.25)
+
+publishing #272: std_msgs.msg.Float32(data=0.25)
+
+publishing #273: std_msgs.msg.Float32(data=0.25)
+
+publishing #274: std_msgs.msg.Float32(data=0.25)
+
+publishing #275: std_msgs.msg.Float32(data=0.25)
+
+publishing #276: std_msgs.msg.Float32(data=0.25)
+
+publishing #277: std_msgs.msg.Float32(data=0.25)
+
+publishing #278: std_msgs.msg.Float32(data=0.25)
+
+publishing #279: std_msgs.msg.Float32(data=0.25)
+
+publishing #280: std_msgs.msg.Float32(data=0.25)
+
+publishing #281: std_msgs.msg.Float32(data=0.25)
+
+publishing #282: std_msgs.msg.Float32(data=0.25)
+
+publishing #283: std_msgs.msg.Float32(data=0.25)
+
+publishing #284: std_msgs.msg.Float32(data=0.25)
+
+publishing #285: std_msgs.msg.Float32(data=0.25)
+
+publishing #286: std_msgs.msg.Float32(data=0.25)
+
+publishing #287: std_msgs.msg.Float32(data=0.25)
+
+publishing #288: std_msgs.msg.Float32(data=0.25)
+
+publishing #289: std_msgs.msg.Float32(data=0.25)
+
+publishing #290: std_msgs.msg.Float32(data=0.25)
+
+publishing #291: std_msgs.msg.Float32(data=0.25)
+
+publishing #292: std_msgs.msg.Float32(data=0.25)
+
+publishing #293: std_msgs.msg.Float32(data=0.25)
+
+publishing #294: std_msgs.msg.Float32(data=0.25)
+
+publishing #295: std_msgs.msg.Float32(data=0.25)
+
+publishing #296: std_msgs.msg.Float32(data=0.25)
+
+publishing #297: std_msgs.msg.Float32(data=0.25)
+
+publishing #298: std_msgs.msg.Float32(data=0.25)
+
+publishing #299: std_msgs.msg.Float32(data=0.25)
+
+publishing #300: std_msgs.msg.Float32(data=0.25)
+
+publishing #301: std_msgs.msg.Float32(data=0.25)
+
+publishing #302: std_msgs.msg.Float32(data=0.25)
+
+publishing #303: std_msgs.msg.Float32(data=0.25)
+
+publishing #304: std_msgs.msg.Float32(data=0.25)
+
+publishing #305: std_msgs.msg.Float32(data=0.25)
+
+publishing #306: std_msgs.msg.Float32(data=0.25)
+
+publishing #307: std_msgs.msg.Float32(data=0.25)
+
+publishing #308: std_msgs.msg.Float32(data=0.25)
+
+publishing #309: std_msgs.msg.Float32(data=0.25)
+
+publishing #310: std_msgs.msg.Float32(data=0.25)
+
+publishing #311: std_msgs.msg.Float32(data=0.25)
+
+publishing #312: std_msgs.msg.Float32(data=0.25)
+
+publishing #313: std_msgs.msg.Float32(data=0.25)
+
+publishing #314: std_msgs.msg.Float32(data=0.25)
+
+publishing #315: std_msgs.msg.Float32(data=0.25)
+
+publishing #316: std_msgs.msg.Float32(data=0.25)
+
+publishing #317: std_msgs.msg.Float32(data=0.25)
+
+publishing #318: std_msgs.msg.Float32(data=0.25)
+
+publishing #319: std_msgs.msg.Float32(data=0.25)
+
+publishing #320: std_msgs.msg.Float32(data=0.25)
+
+publishing #321: std_msgs.msg.Float32(data=0.25)
+
+publishing #322: std_msgs.msg.Float32(data=0.25)
+
+publishing #323: std_msgs.msg.Float32(data=0.25)
+
+publishing #324: std_msgs.msg.Float32(data=0.25)
+
+publishing #325: std_msgs.msg.Float32(data=0.25)
+
+publishing #326: std_msgs.msg.Float32(data=0.25)
+
+publishing #327: std_msgs.msg.Float32(data=0.25)
+
+publishing #328: std_msgs.msg.Float32(data=0.25)
+
+publishing #329: std_msgs.msg.Float32(data=0.25)
+
+publishing #330: std_msgs.msg.Float32(data=0.25)
+
+publishing #331: std_msgs.msg.Float32(data=0.25)
+
+publishing #332: std_msgs.msg.Float32(data=0.25)
+
+publishing #333: std_msgs.msg.Float32(data=0.25)
+
+publishing #334: std_msgs.msg.Float32(data=0.25)
+
+publishing #335: std_msgs.msg.Float32(data=0.25)
+
+publishing #336: std_msgs.msg.Float32(data=0.25)
+
+publishing #337: std_msgs.msg.Float32(data=0.25)
+
+publishing #338: std_msgs.msg.Float32(data=0.25)
+
+publishing #339: std_msgs.msg.Float32(data=0.25)
+
+publishing #340: std_msgs.msg.Float32(data=0.25)
+
+publishing #341: std_msgs.msg.Float32(data=0.25)
+
+publishing #342: std_msgs.msg.Float32(data=0.25)
+
+publishing #343: std_msgs.msg.Float32(data=0.25)
+
+publishing #344: std_msgs.msg.Float32(data=0.25)
+
+publishing #345: std_msgs.msg.Float32(data=0.25)
+
+publishing #346: std_msgs.msg.Float32(data=0.25)
+
+publishing #347: std_msgs.msg.Float32(data=0.25)
+
+publishing #348: std_msgs.msg.Float32(data=0.25)
+
+publishing #349: std_msgs.msg.Float32(data=0.25)
+
+publishing #350: std_msgs.msg.Float32(data=0.25)
+
+publishing #351: std_msgs.msg.Float32(data=0.25)
+
+publishing #352: std_msgs.msg.Float32(data=0.25)
+
+publishing #353: std_msgs.msg.Float32(data=0.25)
+
+publishing #354: std_msgs.msg.Float32(data=0.25)
+
+publishing #355: std_msgs.msg.Float32(data=0.25)
+
+publishing #356: std_msgs.msg.Float32(data=0.25)
+
+publishing #357: std_msgs.msg.Float32(data=0.25)
+
+publishing #358: std_msgs.msg.Float32(data=0.25)
+
+publishing #359: std_msgs.msg.Float32(data=0.25)
+
+publishing #360: std_msgs.msg.Float32(data=0.25)
+
+publishing #361: std_msgs.msg.Float32(data=0.25)
+
+publishing #362: std_msgs.msg.Float32(data=0.25)
+
+publishing #363: std_msgs.msg.Float32(data=0.25)
+
+publishing #364: std_msgs.msg.Float32(data=0.25)
+
+publishing #365: std_msgs.msg.Float32(data=0.25)
+
+publishing #366: std_msgs.msg.Float32(data=0.25)
+
+publishing #367: std_msgs.msg.Float32(data=0.25)
+
+publishing #368: std_msgs.msg.Float32(data=0.25)
+
+publishing #369: std_msgs.msg.Float32(data=0.25)
+
+publishing #370: std_msgs.msg.Float32(data=0.25)
+
+publishing #371: std_msgs.msg.Float32(data=0.25)
+
+publishing #372: std_msgs.msg.Float32(data=0.25)
+
+publishing #373: std_msgs.msg.Float32(data=0.25)
+
+publishing #374: std_msgs.msg.Float32(data=0.25)
+
+publishing #375: std_msgs.msg.Float32(data=0.25)
+
+publishing #376: std_msgs.msg.Float32(data=0.25)
+
+publishing #377: std_msgs.msg.Float32(data=0.25)
+
+publishing #378: std_msgs.msg.Float32(data=0.25)
+
+publishing #379: std_msgs.msg.Float32(data=0.25)
+
+publishing #380: std_msgs.msg.Float32(data=0.25)
+
+publishing #381: std_msgs.msg.Float32(data=0.25)
+
+publishing #382: std_msgs.msg.Float32(data=0.25)
+
+publishing #383: std_msgs.msg.Float32(data=0.25)
+
+publishing #384: std_msgs.msg.Float32(data=0.25)
+
+publishing #385: std_msgs.msg.Float32(data=0.25)
+
+publishing #386: std_msgs.msg.Float32(data=0.25)
+
+publishing #387: std_msgs.msg.Float32(data=0.25)
+
+publishing #388: std_msgs.msg.Float32(data=0.25)
+
+publishing #389: std_msgs.msg.Float32(data=0.25)
+
+publishing #390: std_msgs.msg.Float32(data=0.25)
+
+publishing #391: std_msgs.msg.Float32(data=0.25)
+
+publishing #392: std_msgs.msg.Float32(data=0.25)
+
+publishing #393: std_msgs.msg.Float32(data=0.25)
+
+publishing #394: std_msgs.msg.Float32(data=0.25)
+
+publishing #395: std_msgs.msg.Float32(data=0.25)
+
+publishing #396: std_msgs.msg.Float32(data=0.25)
+
+publishing #397: std_msgs.msg.Float32(data=0.25)
+
+publishing #398: std_msgs.msg.Float32(data=0.25)
+
+publishing #399: std_msgs.msg.Float32(data=0.25)
+
+publishing #400: std_msgs.msg.Float32(data=0.25)
+
+publishing #401: std_msgs.msg.Float32(data=0.25)
+
+publishing #402: std_msgs.msg.Float32(data=0.25)
+
+publishing #403: std_msgs.msg.Float32(data=0.25)
+
+publishing #404: std_msgs.msg.Float32(data=0.25)
+
+publishing #405: std_msgs.msg.Float32(data=0.25)
+
+publishing #406: std_msgs.msg.Float32(data=0.25)
+
+publishing #407: std_msgs.msg.Float32(data=0.25)
+
+publishing #408: std_msgs.msg.Float32(data=0.25)
+
+publishing #409: std_msgs.msg.Float32(data=0.25)
+
+publishing #410: std_msgs.msg.Float32(data=0.25)
+
+publishing #411: std_msgs.msg.Float32(data=0.25)
+
+publishing #412: std_msgs.msg.Float32(data=0.25)
+
+publishing #413: std_msgs.msg.Float32(data=0.25)
+
+publishing #414: std_msgs.msg.Float32(data=0.25)
+
+publishing #415: std_msgs.msg.Float32(data=0.25)
+
+publishing #416: std_msgs.msg.Float32(data=0.25)
+
+publishing #417: std_msgs.msg.Float32(data=0.25)
+
+publishing #418: std_msgs.msg.Float32(data=0.25)
+
+publishing #419: std_msgs.msg.Float32(data=0.25)
+
+publishing #420: std_msgs.msg.Float32(data=0.25)
+
+publishing #421: std_msgs.msg.Float32(data=0.25)
+
+publishing #422: std_msgs.msg.Float32(data=0.25)
+
+publishing #423: std_msgs.msg.Float32(data=0.25)
+
+publishing #424: std_msgs.msg.Float32(data=0.25)
+
+publishing #425: std_msgs.msg.Float32(data=0.25)
+
+publishing #426: std_msgs.msg.Float32(data=0.25)
+
+publishing #427: std_msgs.msg.Float32(data=0.25)
+
+publishing #428: std_msgs.msg.Float32(data=0.25)
+
+publishing #429: std_msgs.msg.Float32(data=0.25)
+
+publishing #430: std_msgs.msg.Float32(data=0.25)
+
+publishing #431: std_msgs.msg.Float32(data=0.25)
+
+publishing #432: std_msgs.msg.Float32(data=0.25)
+
+publishing #433: std_msgs.msg.Float32(data=0.25)
+
+publishing #434: std_msgs.msg.Float32(data=0.25)
+
+publishing #435: std_msgs.msg.Float32(data=0.25)
+
+publishing #436: std_msgs.msg.Float32(data=0.25)
+
+publishing #437: std_msgs.msg.Float32(data=0.25)
+
+publishing #438: std_msgs.msg.Float32(data=0.25)
+
+publishing #439: std_msgs.msg.Float32(data=0.25)
+
+publishing #440: std_msgs.msg.Float32(data=0.25)
+
+publishing #441: std_msgs.msg.Float32(data=0.25)
+
+publishing #442: std_msgs.msg.Float32(data=0.25)
+
+publishing #443: std_msgs.msg.Float32(data=0.25)
+
+publishing #444: std_msgs.msg.Float32(data=0.25)
+
+publishing #445: std_msgs.msg.Float32(data=0.25)
+
+publishing #446: std_msgs.msg.Float32(data=0.25)
+
+publishing #447: std_msgs.msg.Float32(data=0.25)
+
+publishing #448: std_msgs.msg.Float32(data=0.25)
+
+publishing #449: std_msgs.msg.Float32(data=0.25)
+
+publishing #450: std_msgs.msg.Float32(data=0.25)
+
+publishing #451: std_msgs.msg.Float32(data=0.25)
+
+publishing #452: std_msgs.msg.Float32(data=0.25)
+
+publishing #453: std_msgs.msg.Float32(data=0.25)
+
+publishing #454: std_msgs.msg.Float32(data=0.25)
+
+publishing #455: std_msgs.msg.Float32(data=0.25)
+
+publishing #456: std_msgs.msg.Float32(data=0.25)
+
+publishing #457: std_msgs.msg.Float32(data=0.25)
+
+publishing #458: std_msgs.msg.Float32(data=0.25)
+
+publishing #459: std_msgs.msg.Float32(data=0.25)
+
+publishing #460: std_msgs.msg.Float32(data=0.25)
+
+publishing #461: std_msgs.msg.Float32(data=0.25)
+
+publishing #462: std_msgs.msg.Float32(data=0.25)
+
+publishing #463: std_msgs.msg.Float32(data=0.25)
+
+publishing #464: std_msgs.msg.Float32(data=0.25)
+
+publishing #465: std_msgs.msg.Float32(data=0.25)
+
+publishing #466: std_msgs.msg.Float32(data=0.25)
+
+publishing #467: std_msgs.msg.Float32(data=0.25)
+
+publishing #468: std_msgs.msg.Float32(data=0.25)
+
+publishing #469: std_msgs.msg.Float32(data=0.25)
+
+publishing #470: std_msgs.msg.Float32(data=0.25)
+
+publishing #471: std_msgs.msg.Float32(data=0.25)
+
+publishing #472: std_msgs.msg.Float32(data=0.25)
+
+publishing #473: std_msgs.msg.Float32(data=0.25)
+
+publishing #474: std_msgs.msg.Float32(data=0.25)
+
+publishing #475: std_msgs.msg.Float32(data=0.25)
+
+publishing #476: std_msgs.msg.Float32(data=0.25)
+
+publishing #477: std_msgs.msg.Float32(data=0.25)
+
+publishing #478: std_msgs.msg.Float32(data=0.25)
+
+publishing #479: std_msgs.msg.Float32(data=0.25)
+
+publishing #480: std_msgs.msg.Float32(data=0.25)
+
+publishing #481: std_msgs.msg.Float32(data=0.25)
+
+publishing #482: std_msgs.msg.Float32(data=0.25)
+
+publishing #483: std_msgs.msg.Float32(data=0.25)
+
+publishing #484: std_msgs.msg.Float32(data=0.25)
+
+publishing #485: std_msgs.msg.Float32(data=0.25)
+
+publishing #486: std_msgs.msg.Float32(data=0.25)
+
+publishing #487: std_msgs.msg.Float32(data=0.25)
+
+publishing #488: std_msgs.msg.Float32(data=0.25)
+
+publishing #489: std_msgs.msg.Float32(data=0.25)
+
+publishing #490: std_msgs.msg.Float32(data=0.25)
+
+publishing #491: std_msgs.msg.Float32(data=0.25)
+
+publishing #492: std_msgs.msg.Float32(data=0.25)
+
+publishing #493: std_msgs.msg.Float32(data=0.25)
+
+publishing #494: std_msgs.msg.Float32(data=0.25)
+
+publishing #495: std_msgs.msg.Float32(data=0.25)
+
+publishing #496: std_msgs.msg.Float32(data=0.25)
+
+publishing #497: std_msgs.msg.Float32(data=0.25)
+
+publishing #498: std_msgs.msg.Float32(data=0.25)
+
+publishing #499: std_msgs.msg.Float32(data=0.25)
+
+publishing #500: std_msgs.msg.Float32(data=0.25)
+
+publishing #501: std_msgs.msg.Float32(data=0.25)
+
+publishing #502: std_msgs.msg.Float32(data=0.25)
+
+publishing #503: std_msgs.msg.Float32(data=0.25)
+
+publishing #504: std_msgs.msg.Float32(data=0.25)
+
+publishing #505: std_msgs.msg.Float32(data=0.25)
+
+publishing #506: std_msgs.msg.Float32(data=0.25)
+
+publishing #507: std_msgs.msg.Float32(data=0.25)
+
+publishing #508: std_msgs.msg.Float32(data=0.25)
+
+publishing #509: std_msgs.msg.Float32(data=0.25)
+
+publishing #510: std_msgs.msg.Float32(data=0.25)
+
+publishing #511: std_msgs.msg.Float32(data=0.25)
+
+publishing #512: std_msgs.msg.Float32(data=0.25)
+
+publishing #513: std_msgs.msg.Float32(data=0.25)
+
+publishing #514: std_msgs.msg.Float32(data=0.25)
+
+publishing #515: std_msgs.msg.Float32(data=0.25)
+
+publishing #516: std_msgs.msg.Float32(data=0.25)
+
+publishing #517: std_msgs.msg.Float32(data=0.25)
+
+publishing #518: std_msgs.msg.Float32(data=0.25)
+
+publishing #519: std_msgs.msg.Float32(data=0.25)
+
+publishing #520: std_msgs.msg.Float32(data=0.25)
+
+publishing #521: std_msgs.msg.Float32(data=0.25)
+
+publishing #522: std_msgs.msg.Float32(data=0.25)
+
+publishing #523: std_msgs.msg.Float32(data=0.25)
+

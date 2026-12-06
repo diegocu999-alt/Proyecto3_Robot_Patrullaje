@@ -1,0 +1,47 @@
+[INFO] [1796382563.645778832] [predictor_autonomia]: PREDICTOR LSTM INICIADO
+[INFO] [1796382563.647374901] [predictor_autonomia]: Esperando /battery_state, /cmd_vel y /carga_kg
+[INFO] [1796382573.446963721] [predictor_autonomia]: VENTANA LSTM: 5/30
+[INFO] [1796382578.445450666] [predictor_autonomia]: VENTANA LSTM: 10/30
+[INFO] [1796382583.442161491] [predictor_autonomia]: VENTANA LSTM: 15/30
+[INFO] [1796382588.446090212] [predictor_autonomia]: VENTANA LSTM: 20/30
+[INFO] [1796382593.444327095] [predictor_autonomia]: VENTANA LSTM: 25/30
+[INFO] [1796382598.481001120] [predictor_autonomia]: AUTONOMIA PREDICHA: 330.33 s
+[INFO] [1796382608.459781913] [predictor_autonomia]: AUTONOMIA PREDICHA: 323.11 s
+[INFO] [1796382618.463441918] [predictor_autonomia]: AUTONOMIA PREDICHA: 312.52 s
+[INFO] [1796382628.488976049] [predictor_autonomia]: AUTONOMIA PREDICHA: 312.30 s
+[INFO] [1796382638.530745774] [predictor_autonomia]: AUTONOMIA PREDICHA: 304.24 s
+[INFO] [1796382648.479166097] [predictor_autonomia]: AUTONOMIA PREDICHA: 293.83 s
+[INFO] [1796382658.486895552] [predictor_autonomia]: AUTONOMIA PREDICHA: 284.21 s
+[INFO] [1796382668.480969769] [predictor_autonomia]: AUTONOMIA PREDICHA: 264.98 s
+[INFO] [1796382678.472585049] [predictor_autonomia]: AUTONOMIA PREDICHA: 257.59 s
+[INFO] [1796382688.487922737] [predictor_autonomia]: AUTONOMIA PREDICHA: 253.03 s
+[INFO] [1796382698.474232297] [predictor_autonomia]: AUTONOMIA PREDICHA: 243.75 s
+[INFO] [1796382708.457955190] [predictor_autonomia]: AUTONOMIA PREDICHA: 229.94 s
+[INFO] [1796382718.484482643] [predictor_autonomia]: AUTONOMIA PREDICHA: 219.90 s
+[INFO] [1796382728.496574052] [predictor_autonomia]: AUTONOMIA PREDICHA: 211.46 s
+[INFO] [1796382738.444980381] [predictor_autonomia]: AUTONOMIA PREDICHA: 200.83 s
+[INFO] [1796382748.472818153] [predictor_autonomia]: AUTONOMIA PREDICHA: 193.66 s
+[INFO] [1796382758.467839383] [predictor_autonomia]: AUTONOMIA PREDICHA: 184.14 s
+[INFO] [1796382768.496975689] [predictor_autonomia]: AUTONOMIA PREDICHA: 178.21 s
+[INFO] [1796382778.484302446] [predictor_autonomia]: AUTONOMIA PREDICHA: 165.92 s
+[INFO] [1796382788.449787511] [predictor_autonomia]: AUTONOMIA PREDICHA: 155.80 s
+[INFO] [1796382798.482295970] [predictor_autonomia]: AUTONOMIA PREDICHA: 147.52 s
+[INFO] [1796382808.471225274] [predictor_autonomia]: AUTONOMIA PREDICHA: 138.69 s
+[INFO] [1796382818.447699160] [predictor_autonomia]: AUTONOMIA PREDICHA: 128.60 s
+[INFO] [1796382828.477597384] [predictor_autonomia]: AUTONOMIA PREDICHA: 120.21 s
+[INFO] [1796382838.479243920] [predictor_autonomia]: AUTONOMIA PREDICHA: 111.77 s
+[INFO] [1796382848.488150801] [predictor_autonomia]: AUTONOMIA PREDICHA: 103.54 s
+[INFO] [1796382858.482582875] [predictor_autonomia]: AUTONOMIA PREDICHA: 94.50 s
+[INFO] [1796382868.504377801] [predictor_autonomia]: AUTONOMIA PREDICHA: 81.34 s
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/predictor_autonomia_final.py", line 232, in <module>
+    main()
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/predictor_autonomia_final.py", line 228, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

@@ -1,0 +1,12 @@
+{
+  "estrategia": "lstm",
+  "repeticion": 3,
+  "soc_inicio_movimiento": 0.9969464540481567,
+  "soc_llegada_base": 0.7697452306747437,
+  "autonomia_ultima": 824.2898559570312,
+  "retorno_ordenado": false,
+  "tiempo_desde_inicio_movimiento_s": 284.87,
+  "distancia_base_m": 0.0253,
+  "muestras": 357,
+  "criterio_llegada": "distancia < 0.035 m tras salir > 1 m"
+}

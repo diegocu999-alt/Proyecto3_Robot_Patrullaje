@@ -1,0 +1,25 @@
+{
+  "origen": "SINTETICO REGENERADO",
+  "base": "Modelo energetico documentado en README Avance 1",
+  "semilla": 42,
+  "misiones": 200,
+  "frecuencia_hz": 1,
+  "soc_inicial": 1.0,
+  "soc_limite": 0.1,
+  "capacidad_ah": 0.2,
+  "resistencia_ohm": 0.15,
+  "potencia_base_w": 4.5,
+  "coeficiente_k1": 15,
+  "coeficiente_k2": 6,
+  "ruido_potencia_sigma_w": 0.05,
+  "ocv": "Curva OCV por interpolacion: (0,6.0), (0.1,6.8), (0.2,7.1), (0.5,7.4), (0.8,7.8), (1.0,8.4)",
+  "variables_entrada": [
+    "voltaje_v",
+    "corriente_a",
+    "velocidad_m_s",
+    "carga_kg",
+    "soc"
+  ],
+  "objetivo": "tiempo_restante_s",
+  "nota": "Este dataset no es el archivo original del Avance 1. Se regenero con hipotesis documentadas."
+}

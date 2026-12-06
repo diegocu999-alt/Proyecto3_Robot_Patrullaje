@@ -1,0 +1,120 @@
+Motor scikit-fuzzy cargado: 15 reglas
+[INFO] [1796489279.569624752] [mision_industrial_automatica]: MISION INDUSTRIAL COMPLETA INICIADA
+[WARN] [1796489280.091309625] [mision_industrial_automatica]: ESPERANDO SENSORES VALIDOS
+[INFO] [1796489285.095261181] [mision_industrial_automatica]: OBJETIVO=CP1 | distancia=0.314 m | frente=0.532 m
+[INFO] [1796489286.892084648] [mision_industrial_automatica]: CP1 VISITADO | x=1.005 | y=0.624 | error=0.176 m
+[INFO] [1796489287.093408125] [mision_industrial_automatica]: DECISION CP RECIBIDA | CP1 | CONTINUAR
+[INFO] [1796489290.192095342] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_1 | distancia=0.129 m | frente=0.930 m
+[INFO] [1796489295.191756422] [mision_industrial_automatica]: PASILLO_SUR_1 VISITADO | x=1.003 | y=0.597 | error=0.097 m
+[INFO] [1796489295.295751410] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.999 m | frente=0.496 m
+[INFO] [1796489300.298311800] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.475 m | correccion=-0.100 rad/s
+[INFO] [1796489300.302314997] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.893 m | frente=1.406 m
+[INFO] [1796489305.391371437] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.436 m | correccion=-0.100 rad/s
+[INFO] [1796489305.392672274] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.472 m | frente=1.363 m
+[INFO] [1796489310.400613774] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.395 m | correccion=-0.048 rad/s
+[INFO] [1796489310.404180401] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.055 m | frente=1.333 m
+[INFO] [1796489315.494235023] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.370 m | correccion=0.034 rad/s
+[INFO] [1796489315.496142731] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=1.637 m | frente=1.389 m
+[INFO] [1796489320.502538303] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.360 m | correccion=-0.050 rad/s
+[INFO] [1796489320.503699388] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=1.220 m | frente=1.444 m
+[INFO] [1796489325.592455428] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.354 m | correccion=-0.100 rad/s
+[INFO] [1796489325.594822613] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=0.795 m | frente=1.517 m
+[INFO] [1796489330.592605125] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.357 m | correccion=-0.040 rad/s
+[INFO] [1796489330.596056659] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=0.381 m | frente=1.311 m
+[INFO] [1796489334.992009451] [mision_industrial_automatica]: PASILLO_SUR_2 VISITADO | x=3.903 | y=0.485 | error=0.098 m
+[INFO] [1796489335.692691661] [mision_industrial_automatica]: OBJETIVO=CP2 | distancia=0.328 m | frente=1.022 m
+[INFO] [1796489339.700712070] [mision_industrial_automatica]: CP2 VISITADO | x=3.954 | y=0.626 | error=0.180 m
+[INFO] [1796489340.091625767] [mision_industrial_automatica]: DECISION CP RECIBIDA | CP2 | CONTINUAR
+[INFO] [1796489340.792717804] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.545 m | frente=1.492 m
+[INFO] [1796489345.893182918] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.513 m | correccion=-0.100 rad/s
+[INFO] [1796489345.899031425] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.316 m | frente=0.739 m
+[INFO] [1796489348.896043053] [mision_industrial_automatica]: PASILLO_ESTE_ENTRADA VISITADO | x=4.385 | y=0.596 | error=0.115 m
+[INFO] [1796489350.993389124] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.908 m | frente=0.568 m
+[INFO] [1796489355.994466813] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.627 m | frente=1.643 m
+[INFO] [1796489360.992257815] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.219 m | frente=1.563 m
+[INFO] [1796489365.994330687] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=0.822 m | frente=1.509 m
+[INFO] [1796489371.092148744] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=0.390 m | frente=1.426 m
+[INFO] [1796489373.691875158] [mision_industrial_automatica]: CP3 VISITADO | x=4.490 | y=2.321 | error=0.179 m
+[INFO] [1796489374.093607903] [mision_industrial_automatica]: DECISION CP RECIBIDA | CP3 | CONTINUAR
+[INFO] [1796489376.191130508] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.389 m | correccion=-0.067 rad/s
+[INFO] [1796489376.193463541] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=2.006 m | frente=1.329 m
+[INFO] [1796489381.192785672] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.367 m | correccion=-0.100 rad/s
+[INFO] [1796489381.197252709] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.585 m | frente=1.418 m
+[INFO] [1796489386.291976097] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.358 m | correccion=-0.033 rad/s
+[INFO] [1796489386.294220563] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.157 m | frente=1.386 m
+[INFO] [1796489391.302662299] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.351 m | correccion=-0.049 rad/s
+[INFO] [1796489391.305152945] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.736 m | frente=1.168 m
+[INFO] [1796489396.404617793] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.355 m | correccion=-0.099 rad/s
+[INFO] [1796489396.406754855] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.305 m | frente=0.712 m
+[INFO] [1796489399.197309723] [mision_industrial_automatica]: PASILLO_ESTE_NORTE VISITADO | x=4.517 | y=4.382 | error=0.119 m
+[INFO] [1796489401.494165525] [mision_industrial_automatica]: OBJETIVO=CP4 | distancia=0.550 m | frente=0.677 m
+[INFO] [1796489406.591892726] [mision_industrial_automatica]: OBJETIVO=CP4 | distancia=0.301 m | frente=0.564 m
+[INFO] [1796489408.201096297] [mision_industrial_automatica]: CP4 VISITADO | x=4.167 | y=4.263 | error=0.178 m
+[INFO] [1796489408.592668796] [mision_industrial_automatica]: DECISION CP RECIBIDA | CP4 | CONTINUAR
+[INFO] [1796489411.593310675] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.416 m | frente=0.769 m
+[INFO] [1796489416.692117892] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.987 m | correccion=-0.100 rad/s
+[INFO] [1796489416.696012940] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.306 m | frente=0.721 m
+[INFO] [1796489419.598140851] [mision_industrial_automatica]: PASILLO_NORTE_ENTRADA VISITADO | x=4.407 | y=4.427 | error=0.118 m
+[INFO] [1796489421.691919902] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.912 m | frente=0.482 m
+[INFO] [1796489426.693296265] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.823 m | frente=1.516 m
+[INFO] [1796489431.693389661] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.405 m | frente=1.616 m
+[INFO] [1796489436.698828978] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=0.983 m | frente=1.545 m
+[INFO] [1796489441.813137321] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=0.558 m | frente=1.528 m
+[INFO] [1796489446.492104694] [mision_industrial_automatica]: CP5 VISITADO | x=2.675 | y=4.494 | error=0.175 m
+[INFO] [1796489446.591714220] [mision_industrial_automatica]: DECISION CP RECIBIDA | CP5 | REGRESAR
+[INFO] [1796489446.594587476] [mision_industrial_automatica]: MODO MAMDANI: DERECHA | sentido=CONTINUAR
+[WARN] [1796489446.596138990] [mision_industrial_automatica]: RETORNO A* DESDE CP5 | RUTA=PASILLO_NORTE_OESTE -> CP6 -> PASILLO_OESTE_NORTE -> PASILLO_OESTE_SUR -> BASE
+[INFO] [1796489446.895893833] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.659 m | frente=1.552 m
+[INFO] [1796489451.993759890] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.374 m | correccion=-0.100 rad/s
+[INFO] [1796489451.994893312] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.234 m | frente=1.405 m
+[INFO] [1796489457.098242360] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.364 m | correccion=-0.097 rad/s
+[INFO] [1796489457.099739770] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.810 m | frente=1.455 m
+[INFO] [1796489462.192134691] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.358 m | correccion=-0.083 rad/s
+[INFO] [1796489462.193342453] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.378 m | frente=1.296 m
+[INFO] [1796489465.891547737] [mision_industrial_automatica]: PASILLO_NORTE_OESTE VISITADO | x=1.118 | y=4.516 | error=0.119 m
+[INFO] [1796489467.308381465] [mision_industrial_automatica]: OBJETIVO=CP6 | distancia=0.337 m | frente=1.091 m
+[INFO] [1796489470.494858320] [mision_industrial_automatica]: CP6 VISITADO | x=1.055 | y=4.370 | error=0.179 m
+[INFO] [1796489472.393128947] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.570 m | frente=1.043 m
+[INFO] [1796489477.391205853] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.475 m | correccion=-0.100 rad/s
+[INFO] [1796489477.393034977] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.280 m | frente=0.710 m
+[INFO] [1796489479.892101208] [mision_industrial_automatica]: PASILLO_OESTE_NORTE VISITADO | x=0.618 | y=4.482 | error=0.119 m
+[INFO] [1796489482.392504099] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.986 m | frente=0.596 m
+[INFO] [1796489487.397381300] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.477 m | correccion=-0.100 rad/s
+[INFO] [1796489487.400129564] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.702 m | frente=1.471 m
+[INFO] [1796489492.493449341] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.434 m | correccion=-0.100 rad/s
+[INFO] [1796489492.495100208] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.275 m | frente=1.395 m
+[INFO] [1796489497.592776647] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.401 m | correccion=-0.075 rad/s
+[INFO] [1796489497.596332586] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.854 m | frente=1.365 m
+[INFO] [1796489502.715015583] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.379 m | correccion=-0.054 rad/s
+[INFO] [1796489502.717861365] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.416 m | frente=1.371 m
+[INFO] [1796489507.794237304] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.361 m | correccion=-0.100 rad/s
+[INFO] [1796489507.795623721] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.995 m | frente=1.416 m
+[INFO] [1796489512.895691914] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.343 m | correccion=-0.007 rad/s
+[INFO] [1796489512.897074113] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.564 m | frente=1.451 m
+[INFO] [1796489517.998453454] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.342 m | correccion=0.020 rad/s
+[INFO] [1796489517.999279475] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.136 m | frente=1.402 m
+[INFO] [1796489523.104703429] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.340 m | correccion=-0.085 rad/s
+[INFO] [1796489523.105323870] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.714 m | frente=1.127 m
+[INFO] [1796489528.195967945] [mision_industrial_automatica]: MAMDANI ACTIVO | pared=0.354 m | correccion=-0.050 rad/s
+[INFO] [1796489528.198310695] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.283 m | frente=0.710 m
+[INFO] [1796489530.792356079] [mision_industrial_automatica]: PASILLO_OESTE_SUR VISITADO | x=0.482 | y=0.614 | error=0.115 m
+[INFO] [1796489533.291876793] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.559 m | frente=0.699 m
+[INFO] [1796489538.292462148] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.160 m | frente=0.647 m
+[INFO] [1796489543.292590615] [mision_industrial_automatica]: BASE VISITADO | x=0.973 | y=0.410 | error=0.029 m
+[INFO] [1796489543.294422465] [mision_industrial_automatica]: MISION FINALIZADA | retorno_anticipado=True | base_alcanzada=True
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/navegacion/mision_industrial_final.py", line 480, in <module>
+    main()
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/navegacion/mision_industrial_final.py", line 473, in main
+    rclpy.spin_once(nodo, timeout_sec=0.05)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 208, in spin_once
+    executor.spin_once(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 801, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 784, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt

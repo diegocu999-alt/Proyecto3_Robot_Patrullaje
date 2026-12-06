@@ -1,0 +1,13 @@
+=== AVANCE 3 - ARQUITECTURA LSTM ===
+PredictorAutonomiaLSTM(
+  (lstm): LSTM(5, 64, batch_first=True)
+  (dropout): Dropout(p=0.2, inplace=False)
+  (densa): Linear(in_features=64, out_features=32, bias=True)
+  (relu): ReLU()
+  (salida): Linear(in_features=32, out_features=1, bias=True)
+)
+Entrada: (1, 30, 5)
+Salida: (1, 1)
+Parametros entrenables: 20289
+ARQUITECTURA VERIFICADA CORRECTAMENTE
+NOTA: La red aun no esta entrenada.

@@ -1,0 +1,9 @@
+VALIDACION DERIVADA - RUBRICA
+------------------------------------------------------------
+Sin variacion: Derivada=+0.000 m/s | CUMPLE
+Aumento pequeno: Derivada=+0.100 m/s | CUMPLE
+Disminucion pequena: Derivada=-0.100 m/s | CUMPLE
+Saturacion positiva: Derivada=+0.150 m/s | CUMPLE
+Saturacion negativa: Derivada=-0.150 m/s | CUMPLE
+------------------------------------------------------------
+RESULTADO: 5/5 pruebas

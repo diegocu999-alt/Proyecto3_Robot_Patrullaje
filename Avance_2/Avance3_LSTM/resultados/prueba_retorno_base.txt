@@ -1,0 +1,22 @@
+[INFO] [1795914167.786271057] [prueba_retorno_base]: PRUEBA RETORNO CP6 -> BASE INICIADA
+[WARN] [1795914167.842595548] [prueba_retorno_base]: ESPERANDO SENSORES VALIDOS
+[INFO] [1795914172.841926242] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.565 m | frente=0.968 m
+[INFO] [1795914177.851824341] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.241 m | frente=0.653 m
+[INFO] [1795914180.143564353] [prueba_retorno_base]: PASILLO_OESTE_NORTE VISITADO | x=0.615 | y=4.469 | error=0.119 m
+[INFO] [1795914182.946246979] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.973 m | frente=0.585 m
+[INFO] [1795914187.944100973] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.756 m | frente=1.837 m
+[INFO] [1795914193.046702749] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.435 m | frente=1.804 m
+[INFO] [1795914198.054172943] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.125 m | frente=1.792 m
+[INFO] [1795914203.150380844] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.799 m | frente=1.752 m
+[INFO] [1795914208.247272562] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.472 m | frente=1.717 m
+[INFO] [1795914213.350784461] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.143 m | frente=1.690 m
+[INFO] [1795914218.441616220] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.806 m | frente=1.646 m
+[INFO] [1795914223.441881378] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.485 m | frente=1.605 m
+[INFO] [1795914228.441666698] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.161 m | frente=1.591 m
+[INFO] [1795914233.543735810] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.827 m | frente=1.251 m
+[INFO] [1795914238.543247222] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.508 m | frente=0.910 m
+[INFO] [1795914243.547703130] [prueba_retorno_base]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.196 m | frente=0.623 m
+[INFO] [1795914245.042408047] [prueba_retorno_base]: PASILLO_OESTE_SUR VISITADO | x=0.503 | y=0.618 | error=0.118 m
+[INFO] [1795914248.646455316] [prueba_retorno_base]: OBJETIVO=BASE | distancia=0.488 m | frente=0.771 m
+[INFO] [1795914253.441920420] [prueba_retorno_base]: BASE VISITADO | x=0.835 | y=0.468 | error=0.178 m
+[INFO] [1795914253.443011239] [prueba_retorno_base]: RETORNO COMPLETADO: BASE ALCANZADA

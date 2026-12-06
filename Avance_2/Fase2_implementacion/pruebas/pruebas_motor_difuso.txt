@@ -1,0 +1,9 @@
+MOTOR DIFUSO MAMDANI
+Archivo: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Fase2_implementacion/matlab/controlador_pared.fis
+Reglas cargadas: 15
+-------------------------------------------------------
+Error=+0.000 | Variacion=+0.000 | Omega=-0.000000 rad/s
+Error=-0.250 | Variacion=-0.100 | Omega=+0.585714 rad/s
+Error=-0.100 | Variacion=+0.000 | Omega=+0.500000 rad/s
+Error=+0.100 | Variacion=+0.000 | Omega=-0.500000 rad/s
+Error=+0.250 | Variacion=+0.100 | Omega=-0.585714 rad/s

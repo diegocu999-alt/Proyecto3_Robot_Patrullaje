@@ -1,0 +1,3 @@
+[INFO] [1795998470.748801241] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=fijo | velocidad=0.15 m/s | puntos=6
+[INFO] [1795998817.202181049] [supervisor_inteligente]: PUNTO=CP1 | MODO=fijo | SoC=0.250 | AUTONOMIA=None | UMBRAL_RETORNO=3.20s | REGRESAR=True | MOTIVO=fijo
+[WARN] [1795998817.203388645] [supervisor_inteligente]: ORDEN DE RETORNO ACTIVADA

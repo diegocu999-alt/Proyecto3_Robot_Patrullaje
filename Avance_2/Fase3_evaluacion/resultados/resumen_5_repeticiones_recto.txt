@@ -1,0 +1,7 @@
+PASILLO RECTO - 5 REPETICIONES - 0.10 m/s
+Resultados preliminares; colisiones no verificadas
+
+rmse_m: 0.10496
+error_max_m: 0.15955
+sobrepaso_m: 0.01219
+estabilizacion_s: 6.72040

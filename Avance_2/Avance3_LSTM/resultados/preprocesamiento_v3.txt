@@ -1,0 +1,6 @@
+TRAIN: 140 misiones | 13063 ventanas | forma X=(13063, 30, 5)
+VAL: 30 misiones | 2801 ventanas | forma X=(2801, 30, 5)
+TEST: 30 misiones | 2829 ventanas | forma X=(2829, 30, 5)
+
+DIVISION Y NORMALIZACION CORRECTAS
+VENTANAS 30 x 5 GENERADAS

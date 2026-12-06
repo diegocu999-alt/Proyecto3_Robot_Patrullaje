@@ -1,0 +1,11 @@
+[INFO] [1796009943.543362959] [mision_industrial_automatica]: MISION INDUSTRIAL COMPLETA INICIADA
+[WARN] [1796009943.600384848] [mision_industrial_automatica]: ESPERANDO SENSORES VALIDOS
+[INFO] [1796009948.602316573] [mision_industrial_automatica]: OBJETIVO=CP1 | distancia=0.352 m | frente=0.580 m
+[INFO] [1796009951.202024100] [mision_industrial_automatica]: CP1 VISITADO | x=1.004 | y=0.621 | error=0.179 m
+[WARN] [1796009951.556739837] [mision_industrial_automatica]: ORDEN RECIBIDA: RETORNO PENDIENTE
+[WARN] [1796009953.201097872] [mision_industrial_automatica]: RETORNO AUTOMATICO DESDE CP1
+[INFO] [1796009953.603007272] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.225 m | frente=0.393 m
+[INFO] [1796009958.701087906] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.225 m | frente=0.710 m
+[INFO] [1796009963.701058417] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.076 m | frente=0.397 m
+[INFO] [1796009966.300913985] [mision_industrial_automatica]: BASE VISITADO | x=1.000 | y=0.430 | error=0.030 m
+[INFO] [1796009966.304670939] [mision_industrial_automatica]: MISION COMPLETADA: 6 CP Y BASE

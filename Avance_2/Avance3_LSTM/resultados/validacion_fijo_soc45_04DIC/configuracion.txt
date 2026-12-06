@@ -1,0 +1,6 @@
+Modo: fijo
+SoC inicial: 45 %
+Umbral fijo: 30 %
+SoC minimo: 10 %
+Carga: 0.25 kg
+Velocidad: 0.10 m/s

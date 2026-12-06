@@ -1,0 +1,5 @@
+publisher: beginning loop
+publishing #1: std_msgs.msg.Float32(data=0.25)
+
+publishing #2: std_msgs.msg.Float32(data=0.25)
+

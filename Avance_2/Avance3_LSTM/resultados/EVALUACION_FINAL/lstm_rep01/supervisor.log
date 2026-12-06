@@ -1,0 +1,19 @@
+[INFO] [1796379439.316679777] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=lstm | velocidad=0.10 m/s | puntos=6
+[INFO] [1796379483.767473998] [supervisor_inteligente]: PUNTO=CP1 | MODO=lstm | SoC=0.417 | AUTONOMIA=327.9365234375 | UMBRAL_RETORNO=4.80s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796379536.765882424] [supervisor_inteligente]: PUNTO=CP2 | MODO=lstm | SoC=0.369 | AUTONOMIA=279.0608215332031 | UMBRAL_RETORNO=48.00s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796379570.775707046] [supervisor_inteligente]: PUNTO=CP3 | MODO=lstm | SoC=0.338 | AUTONOMIA=244.8260955810547 | UMBRAL_RETORNO=77.27s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796379605.765499998] [supervisor_inteligente]: PUNTO=CP4 | MODO=lstm | SoC=0.305 | AUTONOMIA=212.3234100341797 | UMBRAL_RETORNO=108.26s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796379644.267751873] [supervisor_inteligente]: PUNTO=CP5 | MODO=lstm | SoC=0.269 | AUTONOMIA=176.87136840820312 | UMBRAL_RETORNO=82.72s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796379668.765576627] [supervisor_inteligente]: PUNTO=CP6 | MODO=lstm | SoC=0.247 | AUTONOMIA=150.9984588623047 | UMBRAL_RETORNO=61.12s | REGRESAR=False | MOTIVO=lstm
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 235, in <module>
+    main()
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 231, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

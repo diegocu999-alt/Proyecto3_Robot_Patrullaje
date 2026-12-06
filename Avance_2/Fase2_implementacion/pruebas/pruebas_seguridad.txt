@@ -1,0 +1,8 @@
+PRUEBAS DE HISTÉRESIS
+---------------------------------------------
+Distancia=1.00 m | Emergencia=False
+Distancia=0.40 m | Emergencia=False
+Distancia=0.24 m | Emergencia=True
+Distancia=0.28 m | Emergencia=True
+Distancia=0.33 m | Emergencia=True
+Distancia=0.36 m | Emergencia=False

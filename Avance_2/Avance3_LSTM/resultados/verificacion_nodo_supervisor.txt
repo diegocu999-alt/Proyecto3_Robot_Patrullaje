@@ -1,0 +1,23 @@
+/supervisor_inteligente
+  Subscribers:
+    /autonomia_restante: std_msgs/msg/Float32
+    /battery_state: sensor_msgs/msg/BatteryState
+    /odom: nav_msgs/msg/Odometry
+  Publishers:
+    /decision_retorno_info: std_msgs/msg/String
+    /orden_retorno: std_msgs/msg/Bool
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /supervisor_inteligente/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /supervisor_inteligente/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /supervisor_inteligente/get_parameters: rcl_interfaces/srv/GetParameters
+    /supervisor_inteligente/list_parameters: rcl_interfaces/srv/ListParameters
+    /supervisor_inteligente/set_parameters: rcl_interfaces/srv/SetParameters
+    /supervisor_inteligente/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+

@@ -1,0 +1,12 @@
+{
+  "estrategia": "fijo",
+  "repeticion": 2,
+  "soc_inicio_movimiento": 0.958977460861206,
+  "soc_llegada_base": 0.6867483258247375,
+  "autonomia_ultima": null,
+  "retorno_ordenado": false,
+  "tiempo_desde_inicio_movimiento_s": 334.88,
+  "distancia_base_m": 0.0314,
+  "muestras": 911,
+  "criterio_llegada": "distancia < 0.035 m tras salir > 1 m"
+}

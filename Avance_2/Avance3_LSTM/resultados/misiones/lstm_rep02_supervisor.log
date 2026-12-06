@@ -1,0 +1,8 @@
+[INFO] [1796102388.616900045] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=lstm | velocidad=0.08 m/s | puntos=6
+[WARN] [1796102483.076972060] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[WARN] [1796102488.570955407] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[INFO] [1796102538.572801778] [supervisor_inteligente]: PUNTO=CP2 | MODO=lstm | SoC=0.950 | AUTONOMIA=873.843017578125 | UMBRAL_RETORNO=47.55s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796102575.072578418] [supervisor_inteligente]: PUNTO=CP3 | MODO=lstm | SoC=0.921 | AUTONOMIA=867.8751831054688 | UMBRAL_RETORNO=74.40s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796102613.071368586] [supervisor_inteligente]: PUNTO=CP4 | MODO=lstm | SoC=0.891 | AUTONOMIA=857.43603515625 | UMBRAL_RETORNO=97.95s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796102653.071077882] [supervisor_inteligente]: PUNTO=CP5 | MODO=lstm | SoC=0.859 | AUTONOMIA=852.3593139648438 | UMBRAL_RETORNO=82.65s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796102680.072703173] [supervisor_inteligente]: PUNTO=CP6 | MODO=lstm | SoC=0.837 | AUTONOMIA=843.0988159179688 | UMBRAL_RETORNO=58.20s | REGRESAR=False | MOTIVO=lstm

@@ -1,0 +1,3 @@
+[INFO] [1796009825.091593218] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=lstm | velocidad=0.08 m/s | puntos=6
+[INFO] [1796009951.554290821] [supervisor_inteligente]: PUNTO=CP1 | MODO=lstm | SoC=0.500 | AUTONOMIA=1.0 | UMBRAL_RETORNO=6.00s | REGRESAR=True | MOTIVO=lstm
+[WARN] [1796009951.556329405] [supervisor_inteligente]: ORDEN DE RETORNO ACTIVADA

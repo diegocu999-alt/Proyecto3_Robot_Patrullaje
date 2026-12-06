@@ -1,0 +1,57 @@
+[System]
+Name='controlador_pared'
+Type='mamdani'
+Version=2.0
+NumInputs=2
+NumOutputs=1
+NumRules=15
+AndMethod='min'
+OrMethod='max'
+ImpMethod='min'
+AggMethod='max'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='error_lateral'
+Range=[-0.3 0.3]
+NumMFs=5
+MF1='muy_cerca':'trapmf',[-0.3 -0.3 -0.2 -0.1]
+MF2='cerca':'trimf',[-0.2 -0.1 0]
+MF3='correcto':'trimf',[-0.1 0 0.1]
+MF4='lejos':'trimf',[0 0.1 0.2]
+MF5='muy_lejos':'trapmf',[0.1 0.2 0.3 0.3]
+
+[Input2]
+Name='variacion_error'
+Range=[-0.15 0.15]
+NumMFs=3
+MF1='acercandose':'trapmf',[-0.15 -0.15 -0.075 0]
+MF2='estable':'trimf',[-0.075 0 0.075]
+MF3='alejandose':'trapmf',[0 0.075 0.15 0.15]
+
+[Output1]
+Name='velocidad_angular'
+Range=[-1.2 1.2]
+NumMFs=5
+MF1='girofuerte_derecha':'trapmf',[-1.2 -1.2 -0.9 0.6]
+MF2='giro_derecha':'trimf',[-0.9 -0.6 0]
+MF3='recto':'trimf',[-0.3 0 0.3]
+MF4='giro_izquierda':'trimf',[0 0.6 0.9]
+MF5='girofuerte_izquierda':'trapmf',[-0.6 0.9 1.2 1.2]
+
+[Rules]
+1 1, 5 (1) : 1
+2 1, 5 (1) : 1
+3 1, 4 (1) : 1
+1 2, 5 (1) : 1
+2 2, 4 (1) : 1
+3 2, 3 (1) : 1
+1 3, 4 (1) : 1
+2 3, 3 (1) : 1
+3 3, 2 (1) : 1
+4 1, 3 (1) : 1
+4 2, 2 (1) : 1
+4 3, 1 (1) : 1
+5 1, 2 (1) : 1
+5 2, 1 (1) : 1
+5 3, 1 (1) : 1

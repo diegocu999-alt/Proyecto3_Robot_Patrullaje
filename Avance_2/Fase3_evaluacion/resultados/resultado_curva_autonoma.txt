@@ -1,0 +1,23 @@
+FASE 3 - PRUEBA DE CURVA AUTONOMA DE 90 GRADOS
+
+Seguimiento inicial Mamdani: conseguido.
+Deteccion autonoma de apertura: conseguida.
+Aproximacion al punto de giro: conseguida.
+Giro autonomo de 90 grados: conseguido.
+Avance por segundo tramo: conseguido.
+Reactivacion de Mamdani: conseguida.
+Estabilidad posterior a la recuperacion: no conseguida.
+
+Ultima prueba:
+Transicion APROXIMAR: X=1.017 m.
+Transicion GIRAR: X=2.001 m.
+Transicion SALIR: Yaw=-86.38 grados.
+Transicion RECUPERAR: X=1.673 m, Y=-2.643 m, Yaw=-94.72 grados.
+Fin: DESVIACION EN RECUPERACION.
+Yaw final aproximado: -110.54 grados.
+
+Conclusion:
+La curva de 90 grados se ejecuta de forma autonoma.
+El controlador Mamdani se reactiva despues del giro,
+pero no mantiene una orientacion estable.
+La ausencia de colisiones no ha sido verificada.

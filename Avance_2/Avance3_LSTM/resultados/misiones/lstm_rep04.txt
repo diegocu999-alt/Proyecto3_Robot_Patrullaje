@@ -1,0 +1,74 @@
+[INFO] [1796123489.551086322] [mision_industrial_automatica]: MISION INDUSTRIAL COMPLETA INICIADA
+[WARN] [1796123489.603972758] [mision_industrial_automatica]: ESPERANDO SENSORES VALIDOS
+[INFO] [1796123494.604211687] [mision_industrial_automatica]: OBJETIVO=CP1 | distancia=0.266 m | frente=0.487 m
+[INFO] [1796123495.802626955] [mision_industrial_automatica]: CP1 VISITADO | x=1.004 | y=0.623 | error=0.177 m
+[INFO] [1796123499.604273701] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_1 | distancia=0.127 m | frente=1.069 m
+[INFO] [1796123504.703725631] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_1 | distancia=0.103 m | frente=0.525 m
+[INFO] [1796123504.904880625] [mision_industrial_automatica]: PASILLO_SUR_1 VISITADO | x=1.002 | y=0.596 | error=0.096 m
+[INFO] [1796123509.804514573] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.886 m | frente=1.706 m
+[INFO] [1796123514.902720597] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.506 m | frente=1.732 m
+[INFO] [1796123519.903244800] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=2.138 m | frente=1.689 m
+[INFO] [1796123524.903186183] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=1.769 m | frente=1.655 m
+[INFO] [1796123530.004407245] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=1.390 m | frente=1.614 m
+[INFO] [1796123535.003369502] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=1.015 m | frente=1.572 m
+[INFO] [1796123540.103004738] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=0.634 m | frente=1.522 m
+[INFO] [1796123545.103408602] [mision_industrial_automatica]: OBJETIVO=PASILLO_SUR_2 | distancia=0.259 m | frente=1.191 m
+[INFO] [1796123547.703395510] [mision_industrial_automatica]: PASILLO_SUR_2 VISITADO | x=3.902 | y=0.503 | error=0.098 m
+[INFO] [1796123550.206883506] [mision_industrial_automatica]: OBJETIVO=CP2 | distancia=0.313 m | frente=1.394 m
+[INFO] [1796123552.103262506] [mision_industrial_automatica]: CP2 VISITADO | x=3.951 | y=0.631 | error=0.176 m
+[INFO] [1796123555.302164864] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.548 m | frente=1.164 m
+[INFO] [1796123560.305287114] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.283 m | frente=0.693 m
+[INFO] [1796123562.704819418] [mision_industrial_automatica]: PASILLO_ESTE_ENTRADA VISITADO | x=4.381 | y=0.610 | error=0.120 m
+[INFO] [1796123565.303749820] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.895 m | frente=0.708 m
+[INFO] [1796123570.304779261] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.572 m | frente=1.634 m
+[INFO] [1796123575.403210384] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=1.186 m | frente=1.559 m
+[INFO] [1796123580.403272997] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=0.813 m | frente=1.486 m
+[INFO] [1796123585.403559251] [mision_industrial_automatica]: OBJETIVO=CP3 | distancia=0.435 m | frente=1.406 m
+[INFO] [1796123588.804989645] [mision_industrial_automatica]: CP3 VISITADO | x=4.490 | y=2.321 | error=0.180 m
+[INFO] [1796123590.803610723] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=2.175 m | frente=1.472 m
+[INFO] [1796123595.905083083] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.799 m | frente=1.657 m
+[INFO] [1796123600.903925880] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.423 m | frente=1.644 m
+[INFO] [1796123606.004495505] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.040 m | frente=1.453 m
+[INFO] [1796123611.102842261] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.656 m | frente=1.081 m
+[INFO] [1796123616.103675187] [mision_industrial_automatica]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.275 m | frente=0.708 m
+[INFO] [1796123618.503433217] [mision_industrial_automatica]: PASILLO_ESTE_NORTE VISITADO | x=4.500 | y=4.385 | error=0.115 m
+[INFO] [1796123621.104206620] [mision_industrial_automatica]: OBJETIVO=CP4 | distancia=0.535 m | frente=0.809 m
+[INFO] [1796123626.203657619] [mision_industrial_automatica]: OBJETIVO=CP4 | distancia=0.255 m | frente=0.541 m
+[INFO] [1796123627.202868873] [mision_industrial_automatica]: CP4 VISITADO | x=4.167 | y=4.266 | error=0.180 m
+[INFO] [1796123631.302649165] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.413 m | frente=0.957 m
+[INFO] [1796123636.303623941] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.332 m | frente=0.774 m
+[INFO] [1796123639.402804176] [mision_industrial_automatica]: PASILLO_NORTE_ENTRADA VISITADO | x=4.400 | y=4.434 | error=0.120 m
+[INFO] [1796123641.316518846] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.903 m | frente=0.481 m
+[INFO] [1796123646.403833217] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.785 m | frente=1.583 m
+[INFO] [1796123651.402580217] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.410 m | frente=1.608 m
+[INFO] [1796123656.403441307] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=1.032 m | frente=1.564 m
+[INFO] [1796123661.502739062] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=0.651 m | frente=1.529 m
+[INFO] [1796123666.507343812] [mision_industrial_automatica]: OBJETIVO=CP5 | distancia=0.278 m | frente=1.501 m
+[INFO] [1796123667.903458987] [mision_industrial_automatica]: CP5 VISITADO | x=2.673 | y=4.495 | error=0.173 m
+[INFO] [1796123671.603627269] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.548 m | frente=1.635 m
+[INFO] [1796123676.603518345] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.176 m | frente=1.615 m
+[INFO] [1796123681.704736610] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.792 m | frente=1.612 m
+[INFO] [1796123686.803065168] [mision_industrial_automatica]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.406 m | frente=1.334 m
+[INFO] [1796123690.902627775] [mision_industrial_automatica]: PASILLO_NORTE_OESTE VISITADO | x=1.117 | y=4.500 | error=0.117 m
+[INFO] [1796123691.903464462] [mision_industrial_automatica]: OBJETIVO=CP6 | distancia=0.321 m | frente=1.037 m
+[INFO] [1796123695.403916660] [mision_industrial_automatica]: CP6 VISITADO | x=1.057 | y=4.363 | error=0.173 m
+[INFO] [1796123697.507764836] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.573 m | frente=0.380 m
+[INFO] [1796123702.603045724] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_NORTE | distancia=0.411 m | frente=0.820 m
+[INFO] [1796123706.804006615] [mision_industrial_automatica]: PASILLO_OESTE_NORTE VISITADO | x=0.615 | y=4.469 | error=0.120 m
+[INFO] [1796123707.603237722] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.971 m | frente=0.527 m
+[INFO] [1796123712.606288328] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.826 m | frente=1.816 m
+[INFO] [1796123717.704417351] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.448 m | frente=1.817 m
+[INFO] [1796123722.803255865] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=3.064 m | frente=1.783 m
+[INFO] [1796123727.803522020] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.689 m | frente=1.744 m
+[INFO] [1796123732.904360222] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=2.306 m | frente=1.717 m
+[INFO] [1796123738.004376946] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.925 m | frente=1.660 m
+[INFO] [1796123743.104504305] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.544 m | frente=1.631 m
+[INFO] [1796123748.103427255] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=1.166 m | frente=1.588 m
+[INFO] [1796123753.202522241] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.780 m | frente=1.205 m
+[INFO] [1796123758.206453552] [mision_industrial_automatica]: OBJETIVO=PASILLO_OESTE_SUR | distancia=0.445 m | frente=0.871 m
+[INFO] [1796123762.903119729] [mision_industrial_automatica]: PASILLO_OESTE_SUR VISITADO | x=0.503 | y=0.616 | error=0.116 m
+[INFO] [1796123763.210710228] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.540 m | frente=0.520 m
+[INFO] [1796123768.302674204] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.324 m | frente=0.721 m
+[INFO] [1796123773.304420727] [mision_industrial_automatica]: OBJETIVO=BASE | distancia=0.054 m | frente=0.559 m
+[INFO] [1796123774.902315946] [mision_industrial_automatica]: BASE VISITADO | x=0.973 | y=0.411 | error=0.029 m
+[INFO] [1796123774.903087856] [mision_industrial_automatica]: MISION FINALIZADA | retorno_anticipado=False | base_alcanzada=True

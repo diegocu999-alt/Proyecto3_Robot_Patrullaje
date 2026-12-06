@@ -1,0 +1,19 @@
+[INFO] [1796382887.098583547] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=lstm | velocidad=0.10 m/s | puntos=6
+[INFO] [1796382935.557220462] [supervisor_inteligente]: PUNTO=CP1 | MODO=lstm | SoC=0.414 | AUTONOMIA=326.4792175292969 | UMBRAL_RETORNO=4.80s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796382988.555528202] [supervisor_inteligente]: PUNTO=CP2 | MODO=lstm | SoC=0.366 | AUTONOMIA=278.0466613769531 | UMBRAL_RETORNO=48.00s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796383022.554199297] [supervisor_inteligente]: PUNTO=CP3 | MODO=lstm | SoC=0.335 | AUTONOMIA=246.12771606445312 | UMBRAL_RETORNO=77.27s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796383058.058163129] [supervisor_inteligente]: PUNTO=CP4 | MODO=lstm | SoC=0.302 | AUTONOMIA=210.44053649902344 | UMBRAL_RETORNO=108.26s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796383096.555030944] [supervisor_inteligente]: PUNTO=CP5 | MODO=lstm | SoC=0.267 | AUTONOMIA=172.54759216308594 | UMBRAL_RETORNO=82.72s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796383121.055420623] [supervisor_inteligente]: PUNTO=CP6 | MODO=lstm | SoC=0.243 | AUTONOMIA=149.06341552734375 | UMBRAL_RETORNO=61.12s | REGRESAR=False | MOTIVO=lstm
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 235, in <module>
+    main()
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 231, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

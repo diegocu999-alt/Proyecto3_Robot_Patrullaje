@@ -1,0 +1,38 @@
+[INFO] [1795996810.263009950] [mision_con_orden_retorno]: PRUEBA BASE -> CP1 -> CP2 INICIADA
+[WARN] [1795996810.304821920] [mision_con_orden_retorno]: ESPERANDO SENSORES VALIDOS
+[INFO] [1795996815.308140692] [mision_con_orden_retorno]: OBJETIVO=CP1 | distancia=0.390 m | frente=0.614 m
+[INFO] [1795996818.609446527] [mision_con_orden_retorno]: CP1 VISITADO | x=1.004 | y=0.624 | error=0.176 m
+[INFO] [1795996820.415173018] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=0.127 m | frente=1.227 m
+[INFO] [1795996825.504080396] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=0.128 m | frente=0.562 m
+[INFO] [1795996826.805371933] [mision_con_orden_retorno]: PASILLO_SUR_1 VISITADO | x=1.002 | y=0.599 | error=0.099 m
+[INFO] [1795996830.506338728] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=3.001 m | frente=1.039 m
+[INFO] [1795996835.604932880] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=2.675 m | frente=1.748 m
+[INFO] [1795996840.612529842] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=2.356 m | frente=1.730 m
+[INFO] [1795996845.704237610] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=2.022 m | frente=1.682 m
+[INFO] [1795996850.722959161] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=1.695 m | frente=1.635 m
+[INFO] [1795996855.807682903] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=1.355 m | frente=1.619 m
+[INFO] [1795996860.810415115] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=1.040 m | frente=1.584 m
+[INFO] [1795996865.906159094] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=0.703 m | frente=1.533 m
+[INFO] [1795996870.905480439] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=0.371 m | frente=1.305 m
+[INFO] [1795996875.803532000] [mision_con_orden_retorno]: PASILLO_SUR_2 VISITADO | x=3.901 | y=0.503 | error=0.099 m
+[INFO] [1795996875.914727955] [mision_con_orden_retorno]: OBJETIVO=CP2 | distancia=0.312 m | frente=1.009 m
+[INFO] [1795996881.005639202] [mision_con_orden_retorno]: CP2 VISITADO | x=3.951 | y=0.631 | error=0.176 m
+[INFO] [1795996881.006432860] [mision_con_orden_retorno]: CP2 VISITADO: ESPERANDO /orden_retorno
+[WARN] [1795996913.164339306] [mision_con_orden_retorno]: ORDEN DE RETORNO RECIBIDA: REGRESANDO A BASE
+[INFO] [1795996913.220631445] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=0.144 m | frente=0.367 m
+[INFO] [1795996918.309148509] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_2 | distancia=0.144 m | frente=0.700 m
+[INFO] [1795996919.805778025] [mision_con_orden_retorno]: PASILLO_SUR_2 VISITADO | x=3.966 | y=0.613 | error=0.119 m
+[INFO] [1795996923.408130828] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=2.968 m | frente=0.716 m
+[INFO] [1795996928.504604543] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=2.703 m | frente=1.789 m
+[INFO] [1795996933.505588851] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=2.385 m | frente=1.744 m
+[INFO] [1795996938.507721918] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=2.067 m | frente=1.720 m
+[INFO] [1795996943.603747895] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=1.740 m | frente=1.681 m
+[INFO] [1795996948.704050869] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=1.409 m | frente=1.627 m
+[INFO] [1795996953.704441078] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=1.101 m | frente=1.597 m
+[INFO] [1795996958.804257672] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=0.772 m | frente=1.557 m
+[INFO] [1795996963.825044169] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=0.459 m | frente=1.386 m
+[INFO] [1795996968.832404984] [mision_con_orden_retorno]: OBJETIVO=PASILLO_SUR_1 | distancia=0.136 m | frente=1.061 m
+[INFO] [1795996969.218033163] [mision_con_orden_retorno]: PASILLO_SUR_1 VISITADO | x=1.119 | y=0.504 | error=0.119 m
+[INFO] [1795996973.903894320] [mision_con_orden_retorno]: OBJETIVO=BASE | distancia=0.052 m | frente=0.412 m
+[INFO] [1795996975.604410533] [mision_con_orden_retorno]: BASE VISITADO | x=1.021 | y=0.421 | error=0.030 m
+[INFO] [1795996975.605439978] [mision_con_orden_retorno]: RETORNO COMPLETADO: BASE ALCANZADA

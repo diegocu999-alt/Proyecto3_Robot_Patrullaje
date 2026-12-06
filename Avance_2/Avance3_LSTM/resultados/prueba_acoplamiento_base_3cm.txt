@@ -1,0 +1,5 @@
+[INFO] [1795914764.414296813] [prueba_acoplamiento_base]: PRUEBA RETORNO CP6 -> BASE INICIADA
+[WARN] [1795914764.475412317] [prueba_acoplamiento_base]: ESPERANDO SENSORES VALIDOS
+[INFO] [1795914769.575710653] [prueba_acoplamiento_base]: OBJETIVO=BASE | distancia=0.035 m | frente=0.537 m
+[INFO] [1795914770.074699275] [prueba_acoplamiento_base]: BASE VISITADO | x=0.973 | y=0.411 | error=0.029 m
+[INFO] [1795914770.076289753] [prueba_acoplamiento_base]: ACOPLAMIENTO GEOMETRICO COMPLETADO

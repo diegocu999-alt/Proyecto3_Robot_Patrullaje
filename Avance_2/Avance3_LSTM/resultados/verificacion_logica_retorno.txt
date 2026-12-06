@@ -1,0 +1,8 @@
+Fijo con SoC menor al 30%: CUMPLE
+Fijo con SoC mayor al 30%: CUMPLE
+LSTM con autonomia insuficiente: CUMPLE
+LSTM con autonomia suficiente: CUMPLE
+Fuera del punto de control: CUMPLE
+LSTM sin prediccion disponible: CUMPLE
+
+6 PRUEBAS DE DECISION COMPLETADAS

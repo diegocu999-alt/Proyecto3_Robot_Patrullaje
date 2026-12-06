@@ -1,0 +1,21 @@
+[INFO] [1795912578.833380645] [prueba_cp1_cp2]: PRUEBA BASE -> CP1 -> CP2 INICIADA
+[INFO] [1795912578.890774101] [prueba_cp1_cp2]: OBJETIVO=CP1 | distancia=0.400 m | frente=1.216 m
+[INFO] [1795912583.891556167] [prueba_cp1_cp2]: OBJETIVO=CP1 | distancia=0.314 m | frente=0.531 m
+[INFO] [1795912586.091770617] [prueba_cp1_cp2]: CP1 VISITADO | x=1.004 | y=0.621 | error=0.179 m
+[INFO] [1795912588.893431192] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_1 | distancia=0.127 m | frente=0.973 m
+[INFO] [1795912594.012910010] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_1 | distancia=0.112 m | frente=0.536 m
+[INFO] [1795912594.392926623] [prueba_cp1_cp2]: PASILLO_SUR_1 VISITADO | x=1.003 | y=0.599 | error=0.099 m
+[INFO] [1795912599.088683010] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=2.949 m | frente=1.538 m
+[INFO] [1795912604.092408916] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=2.631 m | frente=1.750 m
+[INFO] [1795912609.090055604] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=2.310 m | frente=1.719 m
+[INFO] [1795912614.089549834] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=1.997 m | frente=1.681 m
+[INFO] [1795912619.189743597] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=1.676 m | frente=1.631 m
+[INFO] [1795912624.211101313] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=1.369 m | frente=1.597 m
+[INFO] [1795912629.322074290] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=1.045 m | frente=1.560 m
+[INFO] [1795912634.392138117] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=0.721 m | frente=1.533 m
+[INFO] [1795912639.489433299] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=0.392 m | frente=1.305 m
+[INFO] [1795912644.493730954] [prueba_cp1_cp2]: OBJETIVO=PASILLO_SUR_2 | distancia=0.106 m | frente=1.019 m
+[INFO] [1795912644.692359363] [prueba_cp1_cp2]: PASILLO_SUR_2 VISITADO | x=3.900 | y=0.503 | error=0.100 m
+[INFO] [1795912649.502658319] [prueba_cp1_cp2]: OBJETIVO=CP2 | distancia=0.202 m | frente=0.418 m
+[INFO] [1795912649.891801079] [prueba_cp1_cp2]: CP2 VISITADO | x=3.950 | y=0.631 | error=0.176 m
+[INFO] [1795912649.892688209] [prueba_cp1_cp2]: PRUEBA COMPLETADA: CP1 Y CP2 VISITADOS

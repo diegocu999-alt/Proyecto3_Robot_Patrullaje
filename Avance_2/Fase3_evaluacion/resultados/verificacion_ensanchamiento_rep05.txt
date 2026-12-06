@@ -1,0 +1,18 @@
+ESCENARIO: ENSANCHAMIENTO BRUSCO
+REPETICION: 5
+VELOCIDAD NOMINAL: 0.10 m/s
+
+Muestras totales: 652
+Muestras con posicion: 639
+X maxima registrada: 1.7049 m
+X final registrada: 1.7049 m
+Primer cruce de X >= 1.70 m: 63.646 s
+
+Resultado geometrico: OBJETIVO CRUZADO
+Resultado del controlador: TIEMPO_AGOTADO
+
+OBSERVACION:
+El CSV confirma el cruce longitudinal del objetivo.
+El controlador no reporto OBJETIVO_ALCANZADO.
+Se conserva esta discrepancia para el analisis.
+No se ha verificado ausencia de colisiones.

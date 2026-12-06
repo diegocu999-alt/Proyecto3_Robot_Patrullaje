@@ -1,0 +1,2 @@
+[INFO] [1796360735.284004522] [predictor_autonomia]: PREDICTOR LSTM INICIADO
+[INFO] [1796360735.285482244] [predictor_autonomia]: Esperando /battery_state, /cmd_vel y /carga_kg

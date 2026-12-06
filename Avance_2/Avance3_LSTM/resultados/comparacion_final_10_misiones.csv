@@ -1,0 +1,11 @@
+estrategia,repeticion,soc_inicial_pct,soc_final_pct,duracion_s,puntos_visitados,base_alcanzada,retorno_anticipado,autonomia_ultima_s,distancia_base_m
+fijo,1,,,,6,True,False,,
+fijo,2,95.9,68.67,334.88,6,True,False,,0.0314
+fijo,3,99.85,73.16,332.68,6,True,False,,0.0338
+fijo,4,97.81,70.82,334.49,6,True,False,,0.0273
+fijo,5,98.12,71.42,330.93,6,True,False,,0.0327
+lstm,1,99.7,72.57,338.48,6,True,False,818.8641967773438,0.0312
+lstm,2,99.77,77.32,281.09,6,True,False,824.8744506835938,0.0257
+lstm,3,99.69,76.97,284.87,6,True,False,824.2898559570312,0.0253
+lstm,4,99.77,77.06,285.56,6,True,False,825.8518676757812,0.0251
+lstm,5,99.54,77.15,281.67,6,True,False,826.3821411132812,0.0256

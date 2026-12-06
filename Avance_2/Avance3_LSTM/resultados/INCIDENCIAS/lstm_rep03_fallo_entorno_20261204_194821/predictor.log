@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/predictor_autonomia_final.py", line 10, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

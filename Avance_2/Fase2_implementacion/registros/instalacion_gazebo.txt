@@ -1,0 +1,13 @@
+PASO 13 - INSTALACION DE GAZEBO
+vie 20 nov 2026 10:01:33 -05
+Gazebo multi-robot simulator, version 11.10.2
+Copyright (C) 2012 Open Source Robotics Foundation.
+Released under the Apache 2 License.
+http://gazebosim.org
+
+
+gazebo_dev
+gazebo_msgs
+gazebo_plugins
+gazebo_ros
+gazebo_ros_pkgs

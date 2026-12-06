@@ -1,0 +1,6 @@
+PRUEBA DEL MODO ESPEJO
+-------------------------------------------------------
+Error=+0.00 | Derecha=-0.0000 | Izquierda=+0.0000
+Error=-0.10 | Derecha=+0.5000 | Izquierda=-0.5000
+Error=+0.10 | Derecha=-0.5000 | Izquierda=+0.5000
+Error=+0.20 | Derecha=-0.4417 | Izquierda=+0.4417

@@ -1,0 +1,13 @@
+MISION 45 | MAE=6.054 s | RMSE=8.939 s
+GRAFICA: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/graficas/prediccion_mision_45.png
+MISION 185 | MAE=4.191 s | RMSE=6.485 s
+GRAFICA: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/graficas/prediccion_mision_185.png
+MISION 35 | MAE=2.943 s | RMSE=3.863 s
+GRAFICA: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/graficas/prediccion_mision_35.png
+
+=== ERROR POR TRAMO - TODAS LAS MISIONES TEST ===
+Inicio | muestras: 891 | MAE: 5.642 s | RMSE: 8.05 s
+Mitad | muestras: 969 | MAE: 3.589 s | RMSE: 5.607 s
+Final | muestras: 969 | MAE: 3.102 s | RMSE: 3.994 s
+
+EVALUACION DE MISIONES FINALIZADA

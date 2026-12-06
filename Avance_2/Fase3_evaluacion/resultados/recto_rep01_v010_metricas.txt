@@ -1,0 +1,9 @@
+
+METRICAS DE EVALUACION
+------------------------------------------------
+Muestras validas: 31
+Error maximo: 0.1577 m
+RMSE: 0.1489 m
+Sobrepaso inferior: 0.0000 m
+Tiempo estabilizacion: NO ALCANZADO
+------------------------------------------------

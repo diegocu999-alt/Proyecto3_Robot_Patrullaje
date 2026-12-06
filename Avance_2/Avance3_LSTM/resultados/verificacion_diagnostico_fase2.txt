@@ -1,0 +1,4 @@
+DIAGNOSTICO GENERADO CORRECTAMENTE
+ARCHIVO: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/resultados/DIAGNOSTICO_FASE2.md
+MEJORA MAE: 15.82 %
+MEJORA RMSE: 17.52 %

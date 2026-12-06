@@ -1,0 +1,9 @@
+Modo: fijo
+SoC inicial: 45.00 %
+SoC llegada: 20.14 %
+CP patrullaje: 5/6
+CP atravesados: 6/6
+Retorno desde: CP5
+Error llegada: 0.029 m
+Agotamiento: NO
+Resultado: EXITOSO

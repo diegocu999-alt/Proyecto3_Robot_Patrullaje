@@ -1,0 +1,1 @@
+Command '['ros2', 'topic', 'echo', '/carga_kg', '--once']' timed out after 14.999935097999696 seconds

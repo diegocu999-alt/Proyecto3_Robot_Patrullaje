@@ -1,0 +1,32 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Archivos generados por ROS 2
+build/
+install/
+log/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Respaldos temporales
+*.bak
+*.tmp
+*~
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Notebooks temporales
+.ipynb_checkpoints/

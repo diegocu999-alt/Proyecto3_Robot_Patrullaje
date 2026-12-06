@@ -1,0 +1,14 @@
+FASE 3 - ESTADO DE COLISIONES
+
+No se encontraron archivos de contactos o colisiones
+en los registros revisados.
+
+Distancia minima LiDAR observada: 0.208 m.
+Escenario: ruido LiDAR de 2 cm.
+
+RESULTADO:
+Ausencia de colisiones: NO VERIFICADA.
+
+PENDIENTE:
+Validar contactos reales en Gazebo mediante sensores
+de contacto o inspeccion de colisiones.

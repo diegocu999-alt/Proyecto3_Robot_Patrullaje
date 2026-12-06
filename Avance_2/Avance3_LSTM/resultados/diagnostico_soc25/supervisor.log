@@ -1,0 +1,10 @@
+[INFO] [1796275814.900039084] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=lstm | velocidad=0.10 m/s | puntos=6
+[WARN] [1796276084.357920043] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[WARN] [1796276089.383799745] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[WARN] [1796276094.856720991] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[WARN] [1796276099.869903124] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[WARN] [1796276105.356122093] [supervisor_inteligente]: CP1: esperando prediccion LSTM vigente
+[INFO] [1796276108.857361377] [supervisor_inteligente]: PUNTO=CP1 | MODO=lstm | SoC=0.211 | AUTONOMIA=117.14120483398438 | UMBRAL_RETORNO=4.80s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796276160.857469994] [supervisor_inteligente]: PUNTO=CP2 | MODO=lstm | SoC=0.162 | AUTONOMIA=67.20673370361328 | UMBRAL_RETORNO=48.00s | REGRESAR=False | MOTIVO=lstm
+[INFO] [1796276194.356088641] [supervisor_inteligente]: PUNTO=CP3 | MODO=lstm | SoC=0.130 | AUTONOMIA=34.05589294433594 | UMBRAL_RETORNO=77.27s | REGRESAR=True | MOTIVO=lstm
+[WARN] [1796276194.358971359] [supervisor_inteligente]: ORDEN DE RETORNO ACTIVADA

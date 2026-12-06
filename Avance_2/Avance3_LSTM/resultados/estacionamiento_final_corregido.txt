@@ -1,0 +1,2 @@
+[INFO] [1795915783.288534340] [estacionamiento_final]: ESTACIONAMIENTO FINAL INICIADO
+[INFO] [1795915791.141915230] [estacionamiento_final]: ESTACIONAMIENTO COMPLETADO | x=0.985 | y=0.404 | error=0.016m | yaw=86.27 grados

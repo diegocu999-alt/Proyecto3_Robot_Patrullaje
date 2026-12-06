@@ -1,0 +1,18 @@
+[INFO] [1796488456.297200731] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=fijo | velocidad=0.10 m/s | puntos=6
+[INFO] [1796488507.768738868] [supervisor_inteligente]: PUNTO=CP1 | MODO=fijo | SoC=0.410 | AUTONOMIA=317.99517822265625 | UMBRAL_RETORNO=4.80s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796488560.771552461] [supervisor_inteligente]: PUNTO=CP2 | MODO=fijo | SoC=0.362 | AUTONOMIA=265.20062255859375 | UMBRAL_RETORNO=48.00s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796488594.266507062] [supervisor_inteligente]: PUNTO=CP3 | MODO=fijo | SoC=0.330 | AUTONOMIA=240.87135314941406 | UMBRAL_RETORNO=77.27s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796488628.768821523] [supervisor_inteligente]: PUNTO=CP4 | MODO=fijo | SoC=0.299 | AUTONOMIA=206.4613037109375 | UMBRAL_RETORNO=108.26s | REGRESAR=True | MOTIVO=fijo
+[WARN] [1796488628.771582973] [supervisor_inteligente]: ORDEN DE RETORNO ACTIVADA
+Traceback (most recent call last):
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 235, in <module>
+    main()
+  File "/home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/codigo/ros2/supervisor_inteligente_final.py", line 231, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

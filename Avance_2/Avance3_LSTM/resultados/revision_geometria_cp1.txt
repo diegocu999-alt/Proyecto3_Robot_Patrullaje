@@ -1,0 +1,7 @@
+AVANCE 3 - REVISION DEL ESCENARIO ORIGINAL
+Base: (1.0, 0.4)
+CP1: (1.0, 0.8)
+Distancia vertical CP1-bloque: 0.2 m
+Umbral seguridad frontal: 0.35 m
+Conclusion: requiere evaluar trayectoria y acceso seguro
+Mundo original: NO MODIFICADO

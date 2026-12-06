@@ -1,0 +1,22 @@
+[INFO] [1795913850.910303563] [prueba_cp5_cp6]: PRUEBA CP4 -> CP5 -> CP6 INICIADA
+[WARN] [1795913850.968947174] [prueba_cp5_cp6]: ESPERANDO SENSORES VALIDOS
+[INFO] [1795913856.062548969] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.414 m | frente=0.654 m
+[INFO] [1795913861.070765087] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_ENTRADA | distancia=0.236 m | frente=0.658 m
+[INFO] [1795913863.264482464] [prueba_cp5_cp6]: PASILLO_NORTE_ENTRADA VISITADO | x=4.400 | y=4.434 | error=0.119 m
+[INFO] [1795913866.162876116] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=1.905 m | frente=0.488 m
+[INFO] [1795913871.169237450] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=1.808 m | frente=1.528 m
+[INFO] [1795913876.266464102] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=1.496 m | frente=1.627 m
+[INFO] [1795913881.264044243] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=1.169 m | frente=1.584 m
+[INFO] [1795913886.268089065] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=0.845 m | frente=1.541 m
+[INFO] [1795913891.364488143] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=0.519 m | frente=1.527 m
+[INFO] [1795913896.462397583] [prueba_cp5_cp6]: OBJETIVO=CP5 | distancia=0.190 m | frente=1.463 m
+[INFO] [1795913896.663387591] [prueba_cp5_cp6]: CP5 VISITADO | x=2.677 | y=4.495 | error=0.177 m
+[INFO] [1795913901.465906778] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.369 m | frente=1.637 m
+[INFO] [1795913906.463714820] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=1.062 m | frente=1.611 m
+[INFO] [1795913911.466292342] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.757 m | frente=1.616 m
+[INFO] [1795913916.562967996] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.431 m | frente=1.352 m
+[INFO] [1795913921.576763313] [prueba_cp5_cp6]: OBJETIVO=PASILLO_NORTE_OESTE | distancia=0.144 m | frente=1.064 m
+[INFO] [1795913922.163898304] [prueba_cp5_cp6]: PASILLO_NORTE_OESTE VISITADO | x=1.119 | y=4.500 | error=0.119 m
+[INFO] [1795913926.661904436] [prueba_cp5_cp6]: OBJETIVO=CP6 | distancia=0.224 m | frente=0.449 m
+[INFO] [1795913927.472127717] [prueba_cp5_cp6]: CP6 VISITADO | x=1.060 | y=4.366 | error=0.176 m
+[INFO] [1795913927.472866058] [prueba_cp5_cp6]: PRUEBA COMPLETADA: CP5 Y CP6 VISITADOS

@@ -1,0 +1,23 @@
+[INFO] [1795912965.841806589] [prueba_cp1_cp2]: PRUEBA CP2 -> CP3 -> CP4 INICIADA
+[WARN] [1795912965.892478878] [prueba_cp1_cp2]: ESPERANDO SENSORES VALIDOS
+[INFO] [1795912970.993474110] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.439 m | frente=0.869 m
+[INFO] [1795912976.004465469] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_ENTRADA | distancia=0.135 m | frente=0.547 m
+[INFO] [1795912976.291553715] [prueba_cp1_cp2]: PASILLO_ESTE_ENTRADA VISITADO | x=4.382 | y=0.610 | error=0.119 m
+[INFO] [1795912981.094814365] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=1.841 m | frente=1.453 m
+[INFO] [1795912986.103107920] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=1.523 m | frente=1.613 m
+[INFO] [1795912991.195254376] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=1.191 m | frente=1.555 m
+[INFO] [1795912996.205804070] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=0.873 m | frente=1.507 m
+[INFO] [1795913001.305521970] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=0.555 m | frente=1.448 m
+[INFO] [1795913006.393792333] [prueba_cp1_cp2]: OBJETIVO=CP3 | distancia=0.231 m | frente=1.358 m
+[INFO] [1795913007.191679994] [prueba_cp1_cp2]: CP3 VISITADO | x=4.490 | y=2.321 | error=0.180 m
+[INFO] [1795913011.491095559] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.899 m | frente=1.634 m
+[INFO] [1795913016.599949704] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.581 m | frente=1.631 m
+[INFO] [1795913021.692339957] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=1.268 m | frente=1.617 m
+[INFO] [1795913026.791201526] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.942 m | frente=1.363 m
+[INFO] [1795913031.796274038] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.613 m | frente=1.025 m
+[INFO] [1795913036.891601474] [prueba_cp1_cp2]: OBJETIVO=PASILLO_ESTE_NORTE | distancia=0.273 m | frente=0.703 m
+[INFO] [1795913039.590985797] [prueba_cp1_cp2]: PASILLO_ESTE_NORTE VISITADO | x=4.500 | y=4.381 | error=0.119 m
+[INFO] [1795913041.900278162] [prueba_cp1_cp2]: OBJETIVO=CP4 | distancia=0.533 m | frente=0.613 m
+[INFO] [1795913046.997984255] [prueba_cp1_cp2]: OBJETIVO=CP4 | distancia=0.355 m | frente=0.598 m
+[INFO] [1795913049.696564372] [prueba_cp1_cp2]: CP4 VISITADO | x=4.167 | y=4.264 | error=0.178 m
+[INFO] [1795913049.697625804] [prueba_cp1_cp2]: PRUEBA COMPLETADA: CP3 Y CP4 VISITADOS

@@ -1,0 +1,18 @@
+Prueba ROS 2: comunicación Talker-Listener comprobada.
+Paso 22: TurtleBot3 Burger configurado y modelo SDF verificado.
+Paso 25: TurtleBot3 Burger insertado correctamente en pasillo.world.
+Paso 29: nodo controlador_pared.py creado y probado.
+Paso 29: nodo controlador_pared.py creado y probado.
+Paso 29: nodo controlador_pared.py creado y probado.
+Paso 30-31: lectura del LiDAR desde Python verificada.
+Paso 31: lecturas frontal, derecha e izquierda verificadas; ausencia de obstáculo frontal tratada con el alcance máximo del LiDAR.
+Paso 38-39: filtro de tres muestras y variacion del error verificados.
+Paso 39: filtro de 3 muestras y variacion del error verificados con datos reales del LiDAR.
+Paso 47: comparacion MATLAB-Python, 10/10 pruebas cumplen; diferencia maxima 0.007017 rad/s.
+Paso 60-61: controlador integrado iniciado en modo seguro sin movimiento.
+Paso 61: controlador integrado inicia y termina sin errores; movimiento deshabilitado.
+Paso 80: ensayo autonomo de 6 segundos finalizado; distancia lateral aumento de 0.327 a 0.532 m aproximadamente. Seguimiento pendiente de corregir y validar.
+Paso 99: ensayo autonomo de 6 s con velocidad 0.03 m/s y omega limitado a 0.10 rad/s; distancia derecha de 0.334 a 0.338 m; parada activada.
+Paso 99: ensayo autonomo de 6 s con velocidad 0.03 m/s y omega limitado a 0.10 rad/s; distancia derecha de 0.334 a 0.338 m; parada activada.
+Paso 105: ensayo espejo de 6 segundos ejecutado; pared izquierda entre 0.333 y 0.341 m; parada automatica activada.
+Paso 138: ensayo de evaluacion a 0.15 m/s durante 5 segundos. Distancia derecha de 0.330 a 0.292 m; parada temporizada activada.

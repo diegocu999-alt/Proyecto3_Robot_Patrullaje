@@ -1,0 +1,1 @@
+[INFO] [1796489543.294422465] [mision_industrial_automatica]: MISION FINALIZADA | retorno_anticipado=True | base_alcanzada=True

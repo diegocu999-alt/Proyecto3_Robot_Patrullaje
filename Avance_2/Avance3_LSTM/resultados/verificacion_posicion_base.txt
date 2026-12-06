@@ -1,0 +1,11 @@
+AVANCE 3 - VERIFICACION DE POSICION INICIAL
+Escenario: factory_world.world
+Robot: TurtleBot3 Burger
+
+Posicion inicial X: 1.000 m
+Posicion inicial Y: 0.400 m
+Base X: 1.000 m
+Base Y: 0.400 m
+Distancia a la base: 0.000 m
+
+Fuente: lectura de /odom en Gazebo.

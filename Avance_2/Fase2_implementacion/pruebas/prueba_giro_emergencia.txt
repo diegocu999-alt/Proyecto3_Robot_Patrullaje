@@ -1,0 +1,10 @@
+Motor scikit-fuzzy cargado: 15 reglas
+
+PRUEBAS GIRO DE EMERGENCIA
+--------------------------------------------------
+1. Giro izquierdo ante obstaculo: CUMPLE
+2. Histeresis mantiene giro: CUMPLE
+3. Giro derecho en modo espejo: CUMPLE
+4. Perdida LiDAR detiene el robot: CUMPLE
+--------------------------------------------------
+RESULTADO: 4/4 pruebas satisfactorias

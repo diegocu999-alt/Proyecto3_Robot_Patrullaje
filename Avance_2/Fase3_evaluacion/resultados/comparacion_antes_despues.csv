@@ -1,0 +1,5 @@
+metrica,original,redisenado
+RMSE_m,0.1086,0.1015
+Error_maximo_m,0.1617,0.1652
+Sobrepaso_inferior_m,0.0688,0.0083
+Tiempo_estabilizacion_s,No_alcanzado,6.500

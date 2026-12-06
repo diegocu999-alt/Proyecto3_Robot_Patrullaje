@@ -1,0 +1,41 @@
+
+RESULTADOS INDIVIDUALES
+===================================================================================================
+MODO    REP   SoCi %   SoCf %  CONS. pp  TIEMPO s   CP FIS.  CORTE   ERR. m
+---------------------------------------------------------------------------------------------------
+fijo      1    42.31    17.98     27.02    264.13    5    6      0    0.030
+fijo      2    42.33    17.29     27.71    271.34    5    6      0    0.030
+fijo      3    42.32    15.86     29.14    286.54    4    4      0    0.028
+fijo      4    42.24    17.93     27.07    263.92    5    6      0    0.030
+fijo      5    42.32    17.94     27.06    263.96    5    6      0    0.030
+lstm      1    42.30    17.74     27.26    265.25    6    6      0    0.030
+lstm      2    42.24    16.83     28.17    274.96    6    6      0    0.029
+lstm      3    42.23    17.74     27.26    264.85    6    6      0    0.030
+lstm      4    42.33    17.47     27.53    268.22    6    6      0    0.030
+lstm      5    42.24    16.50     28.50    277.63    6    6      0    0.029
+===================================================================================================
+
+COMPARACION ESTADISTICA: MEDIA +/- DESVIACION ESTANDAR
+=====================================================================================
+soc_inicio_navegacion_pct        FIJO:   42.3040 +/- 0.0365 LSTM:   42.2680 +/- 0.0444
+soc_final_pct                    FIJO:   17.4000 +/- 0.9073 LSTM:   17.2560 +/- 0.5629
+soc_minimo_pct                   FIJO:   17.4000 +/- 0.9073 LSTM:   17.2560 +/- 0.5629
+consumo_total_pp                 FIJO:   27.6000 +/- 0.9073 LSTM:   27.7440 +/- 0.5629
+consumo_recorrido_pp             FIJO:   24.9040 +/- 0.9215 LSTM:   25.0120 +/- 0.5450
+capacidad_consumida_mAh          FIJO:   55.2000 +/- 1.8146 LSTM:   55.4880 +/- 1.1258
+duracion_s                       FIJO:  269.9778 +/- 9.7878 LSTM:  270.1802 +/- 5.8077
+cp_patrullados                   FIJO:    4.8000 +/- 0.4472 LSTM:    6.0000 +/- 0.0000
+cobertura_pct                    FIJO:   80.0000 +/- 7.4535 LSTM:  100.0000 +/- 0.0000
+cp_fisicos_registrados           FIJO:    5.6000 +/- 0.8944 LSTM:    6.0000 +/- 0.0000
+cobertura_fisica_pct             FIJO:   93.3333 +/- 14.9071 LSTM:  100.0000 +/- 0.0000
+error_base_m                     FIJO:    0.0296 +/- 0.0009 LSTM:    0.0296 +/- 0.0005
+desfase_bateria_final_s          FIJO:    0.8088 +/- 0.2408 LSTM:    0.2596 +/- 0.1916
+intervalo_max_bateria_s          FIJO:    1.1904 +/- 0.1909 LSTM:    1.4428 +/- 0.6166
+
+RESUMEN DE EVENTOS
+{'modo': 'fijo', 'misiones': 5, 'bases_alcanzadas': 5, 'retornos_anticipados': 5, 'cortes_bateria_observados': 0, 'cp_patrullados_total': 24, 'cp_fisicos_total': 28}
+{'modo': 'lstm', 'misiones': 5, 'bases_alcanzadas': 5, 'retornos_anticipados': 0, 'cortes_bateria_observados': 0, 'cp_patrullados_total': 30, 'cp_fisicos_total': 30}
+
+CONTROL DE CALIDAD DE REGISTROS
+
+ARCHIVOS GENERADOS EN: /home/diego/Proyecto3_robot_patrullaje/Avance_2/Avance3_LSTM/resultados/ANALISIS_FINAL

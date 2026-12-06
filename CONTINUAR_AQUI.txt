@@ -1,0 +1,33 @@
+PROYECTO 3 - AVANCE 2
+
+ESTADO:
+Fase 2: implementacion principal realizada.
+Fase 3: evaluacion en desarrollo.
+
+ULTIMO PASO COMPLETADO:
+Paso 170 - Ensayo de pasillo recto de 10 segundos.
+
+RESULTADOS OBSERVADOS:
+Velocidad programada: 0.10 m/s
+Distancia inicial: 0.459 m
+Distancia objetivo: 0.300 m
+Ultima distancia registrada: 0.255 m
+Parada automatica activada.
+
+ARCHIVO CSV:
+Fase3_evaluacion/datos/recto10s_rep01_v010_20261121_023843.csv
+
+SIGUIENTE PASO:
+Paso 171 - Recortar intervalo de movimiento del CSV
+y calcular RMSE, error maximo, sobrepaso y estabilizacion.
+
+PENDIENTE:
+Evaluar los cuatro escenarios.
+Completar las repeticiones.
+Realizar ciclo de rediseño.
+Preparar adelanto neuronal obligatorio.
+
+NO REPETIR:
+Instalacion de ROS 2, Gazebo, TurtleBot3.
+Motor Mamdani scikit-fuzzy y comparacion MATLAB.
+Pruebas de seguridad ya realizadas.

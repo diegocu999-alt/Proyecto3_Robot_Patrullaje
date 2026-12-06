@@ -1,0 +1,7 @@
+
+PRUEBA DE PARADA AUTOMATICA
+--------------------------------------------------
+Orden anterior: avance 0.15 m/s
+Orden de parada: lineal=0.000 | angular=0.000
+--------------------------------------------------
+RESULTADO: CUMPLE

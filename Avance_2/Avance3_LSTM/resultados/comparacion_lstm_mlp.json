@@ -1,0 +1,53 @@
+{
+  "semilla": 42,
+  "optimizador": "Adam",
+  "tasa_aprendizaje": 0.001,
+  "lote": 64,
+  "epocas_minimas": 20,
+  "epocas_maximas": 30,
+  "early_stopping_paciencia": 5,
+  "normalizacion_objetivo": {
+    "media_train": 466.8646545410156,
+    "std_train": 270.5458068847656
+  },
+  "modelos": {
+    "MLP": {
+      "mejor_epoca": 30,
+      "epocas_ejecutadas": 30,
+      "train": {
+        "MAE_s": 4.796530723571777,
+        "RMSE_s": 7.2670578956604,
+        "MAE_pct_duracion_media": 1.0273921310850458
+      },
+      "val": {
+        "MAE_s": 5.028875827789307,
+        "RMSE_s": 7.810307025909424,
+        "MAE_pct_duracion_media": 1.0765146066453428
+      },
+      "test": {
+        "MAE_s": 4.833788871765137,
+        "RMSE_s": 7.338892936706543,
+        "MAE_pct_duracion_media": 1.024952147552488
+      }
+    },
+    "LSTM": {
+      "mejor_epoca": 11,
+      "epocas_ejecutadas": 20,
+      "train": {
+        "MAE_s": 4.034634113311768,
+        "RMSE_s": 6.032003879547119,
+        "MAE_pct_duracion_media": 0.8641978085229649
+      },
+      "val": {
+        "MAE_s": 4.381080627441406,
+        "RMSE_s": 6.6448445320129395,
+        "MAE_pct_duracion_media": 0.9378432575864377
+      },
+      "test": {
+        "MAE_s": 4.068912982940674,
+        "RMSE_s": 6.053028106689453,
+        "MAE_pct_duracion_media": 0.8627685674129039
+      }
+    }
+  }
+}

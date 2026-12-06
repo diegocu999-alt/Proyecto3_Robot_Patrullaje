@@ -1,0 +1,12 @@
+RESUMEN EXPERIMENTAL FASE 3
+=============================================
+Curva 90 guiada: 5 repeticiones | Promedio=66.08860 | Variable=duracion_registrada_s
+Ensanchamiento: 5 repeticiones | Promedio=0.06234 | Variable=rmse_antes_m
+Ruido LiDAR 2 cm: 5 repeticiones | Promedio=0.08667 | Variable=rmse_m
+
+OBSERVACIONES:
+- Curva 90: trayectoria guiada, autonomia pendiente.
+- Ensanchamiento: repeticion 5 termino por tiempo;
+  CSV confirma cruce de X=1.70 m.
+- Colisiones: pendientes de validar.
+- Comparacion final con pasillo recto: pendiente.

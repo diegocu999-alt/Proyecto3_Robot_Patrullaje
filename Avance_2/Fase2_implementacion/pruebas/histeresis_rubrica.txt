@@ -1,0 +1,7 @@
+PRUEBAS DE HISTÉRESIS - RÚBRICA
+Distancia=1.00 m | Emergencia=False
+Distancia=0.60 m | Emergencia=False
+Distancia=0.34 m | Emergencia=True
+Distancia=0.40 m | Emergencia=True
+Distancia=0.49 m | Emergencia=True
+Distancia=0.51 m | Emergencia=False

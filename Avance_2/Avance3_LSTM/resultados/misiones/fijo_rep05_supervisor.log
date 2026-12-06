@@ -1,0 +1,7 @@
+[INFO] [1796087292.334770718] [supervisor_inteligente]: SUPERVISOR INICIADO | modo=fijo | velocidad=0.08 m/s | puntos=6
+[INFO] [1796087377.796741367] [supervisor_inteligente]: PUNTO=CP1 | MODO=fijo | SoC=0.975 | AUTONOMIA=None | UMBRAL_RETORNO=6.00s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796087442.302982284] [supervisor_inteligente]: PUNTO=CP2 | MODO=fijo | SoC=0.925 | AUTONOMIA=None | UMBRAL_RETORNO=47.55s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796087485.300802805] [supervisor_inteligente]: PUNTO=CP3 | MODO=fijo | SoC=0.891 | AUTONOMIA=None | UMBRAL_RETORNO=74.40s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796087529.798489332] [supervisor_inteligente]: PUNTO=CP4 | MODO=fijo | SoC=0.855 | AUTONOMIA=None | UMBRAL_RETORNO=97.95s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796087576.793899512] [supervisor_inteligente]: PUNTO=CP5 | MODO=fijo | SoC=0.817 | AUTONOMIA=None | UMBRAL_RETORNO=82.65s | REGRESAR=False | MOTIVO=fijo
+[INFO] [1796087608.797198447] [supervisor_inteligente]: PUNTO=CP6 | MODO=fijo | SoC=0.791 | AUTONOMIA=None | UMBRAL_RETORNO=58.20s | REGRESAR=False | MOTIVO=fijo

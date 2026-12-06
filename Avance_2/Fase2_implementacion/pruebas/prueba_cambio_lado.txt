@@ -1,0 +1,12 @@
+
+PRUEBAS DE CAMBIO DE PARED
+--------------------------------------------------
+Cambio a izquierda: CUMPLE
+Historial vacio: CUMPLE
+Error reiniciado: CUMPLE
+Tiempo reiniciado: CUMPLE
+Movimiento deshabilitado: CUMPLE
+Nueva lectura requerida: CUMPLE
+Orden de parada: CUMPLE
+--------------------------------------------------
+RESULTADO: 7/7 pruebas satisfactorias

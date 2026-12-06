@@ -1,0 +1,14 @@
+REVISION DEL ENTORNO - FASE 2
+vie 20 nov 2026 09:27:46 -05
+Distributor ID:	Ubuntu
+Description:	Ubuntu 22.04.5 LTS
+Release:	22.04
+Codename:	jammy
+ROS_DISTRO: humble
+demo_nodes_cpp
+demo_nodes_cpp_native
+demo_nodes_py
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda3        28G   17G   11G  62% /
+Command 'gazebo' not found, but can be installed with:
+sudo apt install gazebo

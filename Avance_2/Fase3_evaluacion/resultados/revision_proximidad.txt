@@ -1,0 +1,33 @@
+REVISION DE PROXIMIDAD - FASE 3
+================================================
+
+Recto 0.10: 5 archivos
+recto_redisenado_rep01_v010_20261121_082639.csv: 0.286 m
+recto_redisenado_rep02_v010_20261121_083706.csv: 0.278 m
+recto_redisenado_rep03_v010_20261121_084315.csv: 0.283 m
+recto_redisenado_rep04_v010_20261121_084342.csv: 0.289 m
+recto_redisenado_rep05_v010_20261121_084411.csv: 0.274 m
+
+Recto 0.20: 5 archivos
+recto_redisenado_rep01_v020_20261121_092334.csv: 0.292 m
+recto_redisenado_rep02_v020_20261121_092511.csv: 0.287 m
+recto_redisenado_rep03_v020_20261121_092541.csv: 0.290 m
+recto_redisenado_rep04_v020_20261121_092610.csv: 0.290 m
+recto_redisenado_rep05_v020_20261121_092637.csv: 0.285 m
+
+Ensanchamiento: 6 archivos
+ensanchamiento_rep01_v010_20261121_142320.csv: 0.248 m
+ensanchamiento_rep01_v010_20261121_143213.csv: 0.254 m
+ensanchamiento_rep02_v010_20261121_143826.csv: 0.253 m
+ensanchamiento_rep03_v010_20261121_144042.csv: 0.267 m
+ensanchamiento_rep04_v010_20261121_144225.csv: 0.264 m
+ensanchamiento_rep05_v010_20261121_144407.csv: 0.270 m
+
+Ruido 2 cm: 5 archivos
+ruido_lidar_2cm_rep01_v010_20261121_154011.csv: 0.208 m
+ruido_lidar_2cm_rep02_v010_20261121_154243.csv: 0.266 m
+ruido_lidar_2cm_rep03_v010_20261121_154448.csv: 0.276 m
+ruido_lidar_2cm_rep04_v010_20261121_154620.csv: 0.260 m
+ruido_lidar_2cm_rep05_v010_20261121_154727.csv: 0.255 m
+
+IMPORTANTE: Distancia minima no equivale a deteccion de colisiones.

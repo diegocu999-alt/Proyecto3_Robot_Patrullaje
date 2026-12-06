@@ -1,0 +1,8 @@
+
+PRUEBA DE SEGURIDAD INTEGRADA
+--------------------------------------------------
+1. Movimiento deshabilitado: CUMPLE
+2. Obstaculo a 0.20 m: CUMPLE
+3. Perdida de datos LiDAR: CUMPLE
+--------------------------------------------------
+RESULTADO: 3/3 pruebas satisfactorias

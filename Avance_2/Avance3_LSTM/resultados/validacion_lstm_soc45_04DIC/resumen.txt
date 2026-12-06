@@ -1,0 +1,9 @@
+Estrategia: LSTM
+SoC inicial configurado: 45.00 %
+SoC antes de llegar: 18.22 %
+Puntos visitados: 6/6
+Cobertura: 100 %
+Base alcanzada: SI
+Agotamiento durante mision: NO
+Error de llegada: 0.030 m
+Resultado: EXITOSO

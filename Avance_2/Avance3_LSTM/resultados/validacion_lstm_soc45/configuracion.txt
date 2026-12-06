@@ -1,0 +1,6 @@
+Estrategia: LSTM
+SoC inicial: 45 %
+SoC minimo: 10 %
+Carga: 0.25 kg
+Velocidad: 0.10 m/s
+Factor de seguridad: 1.2
